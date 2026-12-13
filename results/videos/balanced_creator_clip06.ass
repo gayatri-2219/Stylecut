@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,Alignment,MarginL,MarginR,MarginV,Outline,Shadow
+Style: Default,Arial,21,&H00FFFFFF,&H00000000,&H00000000,1,5,40,40,0,3,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:01.54,Default,,0,0,0,,{\pos(427,374)}to decide to
+Dialogue: 0,0:00:01.56,0:00:02.72,Default,,0,0,0,,{\pos(427,374)}do that, because
+Dialogue: 0,0:00:02.74,0:00:04.02,Default,,0,0,0,,{\pos(427,374)}I couldn't explain
+Dialogue: 0,0:00:04.04,0:00:05.70,Default,,0,0,0,,{\pos(427,374)}this behavior.
+Dialogue: 0,0:00:05.72,0:00:06.56,Default,,0,0,0,,{\pos(427,374)}I could tell
+Dialogue: 0,0:00:06.58,0:00:07.30,Default,,0,0,0,,{\pos(427,374)}the story in
+Dialogue: 0,0:00:07.32,0:00:08.08,Default,,0,0,0,,{\pos(427,374)}a bar at
+Dialogue: 0,0:00:08.10,0:00:08.86,Default,,0,0,0,,{\pos(427,374)}the birthday party
+Dialogue: 0,0:00:08.88,0:00:09.22,Default,,0,0,0,,{\pos(427,374)}at the coffee
+Dialogue: 0,0:00:09.24,0:00:10.34,Default,,0,0,0,,{\pos(427,374)}machine, but I
+Dialogue: 0,0:00:10.36,0:00:11.60,Default,,0,0,0,,{\pos(427,374)}couldn't share it
+Dialogue: 0,0:00:11.62,0:00:12.58,Default,,0,0,0,,{\pos(427,374)}with my peers.
+Dialogue: 0,0:00:12.60,0:00:12.98,Default,,0,0,0,,{\pos(427,374)}In the end
+Dialogue: 0,0:00:13.00,0:00:13.48,Default,,0,0,0,,{\pos(427,374)}I did it.
+Dialogue: 0,0:00:13.50,0:00:15.54,Default,,0,0,0,,{\pos(427,374)}The first case
+Dialogue: 0,0:00:15.56,0:00:16.20,Default,,0,0,0,,{\pos(427,374)}of a sexual
+Dialogue: 0,0:00:16.22,0:00:17.16,Default,,0,0,0,,{\pos(427,374)}necrophilia and a
+Dialogue: 0,0:00:17.18,0:00:19.17,Default,,0,0,0,,{\pos(427,374)}maloduck.

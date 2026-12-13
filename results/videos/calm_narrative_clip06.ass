@@ -1,0 +1,23 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,Alignment,MarginL,MarginR,MarginV,Outline,Shadow
+Style: Default,Arial,21,&H00FFFFFF,&H00000000,&H00000000,1,5,40,40,0,3,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.03,0:00:02.41,Default,,0,0,0,,{\pos(427,403)}to decide to do that,
+Dialogue: 0,0:00:02.43,0:00:04.47,Default,,0,0,0,,{\pos(427,403)}because I couldn't explain this
+Dialogue: 0,0:00:04.49,0:00:05.15,Default,,0,0,0,,{\pos(427,403)}behavior.
+Dialogue: 0,0:00:05.17,0:00:06.45,Default,,0,0,0,,{\pos(427,403)}I could tell the story
+Dialogue: 0,0:00:06.47,0:00:07.61,Default,,0,0,0,,{\pos(427,403)}in a bar at the
+Dialogue: 0,0:00:07.63,0:00:08.67,Default,,0,0,0,,{\pos(427,403)}birthday party at the coffee
+Dialogue: 0,0:00:08.69,0:00:10.85,Default,,0,0,0,,{\pos(427,403)}machine, but I couldn't share
+Dialogue: 0,0:00:10.87,0:00:12.17,Default,,0,0,0,,{\pos(427,403)}it with my peers.
+Dialogue: 0,0:00:12.19,0:00:12.85,Default,,0,0,0,,{\pos(427,403)}In the end I did
+Dialogue: 0,0:00:12.87,0:00:13.07,Default,,0,0,0,,{\pos(427,403)}it.
+Dialogue: 0,0:00:13.09,0:00:15.39,Default,,0,0,0,,{\pos(427,403)}The first case of a
+Dialogue: 0,0:00:15.41,0:00:18.09,Default,,0,0,0,,{\pos(427,403)}sexual necrophilia and a maloduck.

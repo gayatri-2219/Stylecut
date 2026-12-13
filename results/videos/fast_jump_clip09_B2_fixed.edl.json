@@ -1,0 +1,242 @@
+{
+  "video": "data/raw/clip09.mp4",
+  "segments": [
+    {
+      "src_in": 0.0,
+      "src_out": 2.5,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.0
+    },
+    {
+      "src_in": 2.5,
+      "src_out": 5.0,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 2.5
+    },
+    {
+      "src_in": 5.0,
+      "src_out": 6.68,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 5.0
+    },
+    {
+      "src_in": 7.44,
+      "src_out": 10.0,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 6.68
+    },
+    {
+      "src_in": 10.0,
+      "src_out": 12.5,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 9.24
+    },
+    {
+      "src_in": 12.5,
+      "src_out": 15.0,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 11.74
+    },
+    {
+      "src_in": 15.0,
+      "src_out": 17.5,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 14.24
+    },
+    {
+      "src_in": 17.5,
+      "src_out": 20.0,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 16.74
+    },
+    {
+      "src_in": 20.0,
+      "src_out": 22.5,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 19.24
+    },
+    {
+      "src_in": 22.5,
+      "src_out": 25.0333,
+      "zoom": 1.0,
+      "transition_after": null,
+      "dissolve_s": 0.0,
+      "out_start": 21.74
+    }
+  ],
+  "transitions_used": {
+    "hard": 1.0,
+    "jump": 0.0,
+    "dissolve": 0.0
+  },
+  "captions": [
+    {
+      "text": "I mean, so being",
+      "onset": 0.0,
+      "word_end": 1.5,
+      "y": 0.78,
+      "end": 1.48,
+      "start": 0.0
+    },
+    {
+      "text": "able to actually contribute",
+      "onset": 1.5,
+      "word_end": 2.64,
+      "y": 0.78,
+      "end": 2.62,
+      "start": 1.5
+    },
+    {
+      "text": "the knowledge that I",
+      "onset": 2.64,
+      "word_end": 3.64,
+      "y": 0.78,
+      "end": 3.62,
+      "start": 2.64
+    },
+    {
+      "text": "have is also an",
+      "onset": 3.64,
+      "word_end": 5.14,
+      "y": 0.78,
+      "end": 5.12,
+      "start": 3.64
+    },
+    {
+      "text": "exciting part of Wikipedia.",
+      "onset": 5.14,
+      "word_end": 6.5,
+      "y": 0.78,
+      "end": 6.68,
+      "start": 5.14
+    },
+    {
+      "text": "So what do I",
+      "onset": 7.62,
+      "word_end": 9.4,
+      "y": 0.78,
+      "end": 8.62,
+      "start": 6.86
+    },
+    {
+      "text": "do for Wikipedia?",
+      "onset": 9.4,
+      "word_end": 10.08,
+      "y": 0.78,
+      "end": 10.44,
+      "start": 8.64
+    },
+    {
+      "text": "Well, I've been editing",
+      "onset": 11.76,
+      "word_end": 12.96,
+      "y": 0.78,
+      "end": 12.18,
+      "start": 11.0
+    },
+    {
+      "text": "Wikipedia for a while",
+      "onset": 12.96,
+      "word_end": 13.9,
+      "y": 0.78,
+      "end": 13.12,
+      "start": 12.2
+    },
+    {
+      "text": "since 2011 and I've",
+      "onset": 13.9,
+      "word_end": 16.78,
+      "y": 0.78,
+      "end": 16.0,
+      "start": 13.14
+    },
+    {
+      "text": "been very interested in",
+      "onset": 16.78,
+      "word_end": 17.88,
+      "y": 0.78,
+      "end": 17.1,
+      "start": 16.02
+    },
+    {
+      "text": "African cinema and African",
+      "onset": 17.88,
+      "word_end": 20.42,
+      "y": 0.78,
+      "end": 19.64,
+      "start": 17.12
+    },
+    {
+      "text": "arts and general.",
+      "onset": 20.42,
+      "word_end": 21.64,
+      "y": 0.78,
+      "end": 21.46,
+      "start": 19.66
+    },
+    {
+      "text": "And that's basically what",
+      "onset": 22.24,
+      "word_end": 23.44,
+      "y": 0.78,
+      "end": 22.66,
+      "start": 21.48
+    },
+    {
+      "text": "I contribute about.",
+      "onset": 23.44,
+      "word_end": 24.28,
+      "y": 0.78,
+      "end": 24.273,
+      "start": 22.68
+    }
+  ],
+  "fingerprint": {
+    "schema_version": "0.1",
+    "cut_rate_per_s": 0.3667,
+    "mean_shot_s": 2.5,
+    "shot_std_s": 1.102,
+    "pause_target_s": 0.36,
+    "emphasis": {
+      "mean_offset_s": -0.143,
+      "aligned_share": 0.182
+    },
+    "caption": {
+      "onset_offset_ms": 0,
+      "mean_duration_s": 1.2,
+      "max_words": 4,
+      "anchor_y": 0.78
+    },
+    "transitions": {
+      "hard": 1.0,
+      "jump": 0.0,
+      "dissolve": 0.0
+    },
+    "pacing_profile": [
+      0.6,
+      0.2,
+      0.4,
+      0.4,
+      0.2,
+      0.4
+    ]
+  }
+}

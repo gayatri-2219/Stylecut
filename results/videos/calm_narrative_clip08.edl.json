@@ -1,0 +1,242 @@
+{
+  "video": "data/raw/clip08.mp4",
+  "segments": [
+    {
+      "src_in": 0.0,
+      "src_out": 1.92,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.0
+    },
+    {
+      "src_in": 1.92,
+      "src_out": 5.08,
+      "zoom": 1.0,
+      "transition_after": "dissolve",
+      "dissolve_s": 0.28,
+      "out_start": 1.92
+    },
+    {
+      "src_in": 5.14,
+      "src_out": 7.7,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 4.8
+    },
+    {
+      "src_in": 7.7,
+      "src_out": 8.9,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 7.36
+    },
+    {
+      "src_in": 9.3,
+      "src_out": 10.96,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 8.56
+    },
+    {
+      "src_in": 11.32,
+      "src_out": 12.9,
+      "zoom": 1.0,
+      "transition_after": "dissolve",
+      "dissolve_s": 0.28,
+      "out_start": 10.22
+    },
+    {
+      "src_in": 12.98,
+      "src_out": 15.98,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 11.52
+    },
+    {
+      "src_in": 16.62,
+      "src_out": 18.64,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 14.52
+    },
+    {
+      "src_in": 18.64,
+      "src_out": 21.25,
+      "zoom": 1.0,
+      "transition_after": "dissolve",
+      "dissolve_s": 0.28,
+      "out_start": 16.54
+    },
+    {
+      "src_in": 21.25,
+      "src_out": 22.96,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 18.87
+    },
+    {
+      "src_in": 23.14,
+      "src_out": 25.0333,
+      "zoom": 1.0,
+      "transition_after": null,
+      "dissolve_s": 0.0,
+      "out_start": 20.58
+    }
+  ],
+  "transitions_used": {
+    "hard": 0.7,
+    "jump": 0.0,
+    "dissolve": 0.3
+  },
+  "captions": [
+    {
+      "text": "because people, when they attend",
+      "onset": 0.869,
+      "word_end": 3.24,
+      "y": 0.84,
+      "end": 3.249,
+      "start": 0.869
+    },
+    {
+      "text": "Wikipedia editor thoughts, they're very",
+      "onset": 3.269,
+      "word_end": 5.9,
+      "y": 0.84,
+      "end": 5.615,
+      "start": 3.269
+    },
+    {
+      "text": "enthusiastically writing.",
+      "onset": 6.669,
+      "word_end": 7.56,
+      "y": 0.84,
+      "end": 7.509,
+      "start": 6.329
+    },
+    {
+      "text": "It's lots of fun.",
+      "onset": 7.869,
+      "word_end": 8.68,
+      "y": 0.84,
+      "end": 8.789,
+      "start": 7.529
+    },
+    {
+      "text": "You can be very creative,",
+      "onset": 9.549,
+      "word_end": 10.74,
+      "y": 0.84,
+      "end": 10.449,
+      "start": 8.809
+    },
+    {
+      "text": "you do lots of research,",
+      "onset": 11.568999999999999,
+      "word_end": 12.68,
+      "y": 0.84,
+      "end": 11.749,
+      "start": 10.469
+    },
+    {
+      "text": "you get a good result,",
+      "onset": 13.229,
+      "word_end": 14.18,
+      "y": 0.84,
+      "end": 13.089,
+      "start": 11.769
+    },
+    {
+      "text": "a good Wikipedia article.",
+      "onset": 14.568999999999999,
+      "word_end": 15.76,
+      "y": 0.84,
+      "end": 14.749,
+      "start": 13.109
+    },
+    {
+      "text": "But then people come home,",
+      "onset": 16.869,
+      "word_end": 18.44,
+      "y": 0.84,
+      "end": 16.749,
+      "start": 14.769
+    },
+    {
+      "text": "they go to their families,",
+      "onset": 18.869,
+      "word_end": 19.8,
+      "y": 0.84,
+      "end": 17.989,
+      "start": 16.769
+    },
+    {
+      "text": "to their work, to their",
+      "onset": 20.108999999999998,
+      "word_end": 20.84,
+      "y": 0.84,
+      "end": 18.749,
+      "start": 18.009
+    },
+    {
+      "text": "life, to their normal school",
+      "onset": 20.869,
+      "word_end": 22.22,
+      "y": 0.84,
+      "end": 19.849,
+      "start": 18.769
+    },
+    {
+      "text": "life,",
+      "onset": 22.249,
+      "word_end": 22.74,
+      "y": 0.84,
+      "end": 20.809,
+      "start": 19.869
+    },
+    {
+      "text": "and that's so different.",
+      "onset": 23.389,
+      "word_end": 24.94,
+      "y": 0.84,
+      "end": 22.473,
+      "start": 20.829
+    }
+  ],
+  "fingerprint": {
+    "schema_version": "0.1",
+    "cut_rate_per_s": 0.2,
+    "mean_shot_s": 4.286,
+    "shot_std_s": 1.745,
+    "pause_target_s": 0.44,
+    "emphasis": {
+      "mean_offset_s": 0.123,
+      "aligned_share": 0.0
+    },
+    "caption": {
+      "onset_offset_ms": 29,
+      "mean_duration_s": 1.791,
+      "max_words": 5,
+      "anchor_y": 0.84
+    },
+    "transitions": {
+      "hard": 0.6667,
+      "jump": 0.0,
+      "dissolve": 0.3333
+    },
+    "pacing_profile": [
+      0.2,
+      0.0,
+      0.2,
+      0.4,
+      0.2,
+      0.2
+    ]
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "video": "data/raw/clip10.mp4",
+  "segments": [
+    {
+      "src_in": 0.0,
+      "src_out": 2.5,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.0
+    },
+    {
+      "src_in": 2.5,
+      "src_out": 5.0,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 2.5
+    },
+    {
+      "src_in": 5.0,
+      "src_out": 7.5,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 5.0
+    },
+    {
+      "src_in": 7.5,
+      "src_out": 10.0,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 7.5
+    },
+    {
+      "src_in": 10.0,
+      "src_out": 12.5,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 10.0
+    },
+    {
+      "src_in": 12.5,
+      "src_out": 15.0,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 12.5
+    },
+    {
+      "src_in": 15.0,
+      "src_out": 17.5,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 15.0
+    },
+    {
+      "src_in": 17.5,
+      "src_out": 20.0,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 17.5
+    },
+    {
+      "src_in": 20.0,
+      "src_out": 22.5,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 20.0
+    },
+    {
+      "src_in": 22.5,
+      "src_out": 25.0333,
+      "zoom": 1.0,
+      "transition_after": null,
+      "dissolve_s": 0.0,
+      "out_start": 22.5
+    }
+  ],
+  "transitions_used": {
+    "hard": 1.0,
+    "jump": 0.0,
+    "dissolve": 0.0
+  },
+  "captions": [
+    {
+      "text": "like children, information about",
+      "onset": 0.0,
+      "word_end": 2.88,
+      "y": 0.78,
+      "end": 2.86,
+      "start": 0.0
+    },
+    {
+      "text": "you or start information",
+      "onset": 2.88,
+      "word_end": 5.0,
+      "y": 0.78,
+      "end": 4.98,
+      "start": 2.88
+    },
+    {
+      "text": "like your home address",
+      "onset": 5.0,
+      "word_end": 7.76,
+      "y": 0.78,
+      "end": 7.74,
+      "start": 5.0
+    },
+    {
+      "text": "and your ID number.",
+      "onset": 7.76,
+      "word_end": 12.3,
+      "y": 0.78,
+      "end": 12.3,
+      "start": 7.76
+    },
+    {
+      "text": "Any of that information",
+      "onset": 12.5,
+      "word_end": 14.02,
+      "y": 0.78,
+      "end": 14.0,
+      "start": 12.5
+    },
+    {
+      "text": "has been specially categorized",
+      "onset": 14.02,
+      "word_end": 15.74,
+      "y": 0.78,
+      "end": 15.72,
+      "start": 14.02
+    },
+    {
+      "text": "and companies have to",
+      "onset": 15.74,
+      "word_end": 17.48,
+      "y": 0.78,
+      "end": 17.46,
+      "start": 15.74
+    },
+    {
+      "text": "meet a certain,",
+      "onset": 17.48,
+      "word_end": 17.98,
+      "y": 0.78,
+      "end": 18.56,
+      "start": 17.48
+    },
+    {
+      "text": "they have to justify",
+      "onset": 18.58,
+      "word_end": 20.48,
+      "y": 0.78,
+      "end": 20.46,
+      "start": 18.58
+    },
+    {
+      "text": "according to a certain",
+      "onset": 20.48,
+      "word_end": 23.24,
+      "y": 0.78,
+      "end": 23.22,
+      "start": 20.48
+    },
+    {
+      "text": "list of questions.",
+      "onset": 23.24,
+      "word_end": 24.18,
+      "y": 0.78,
+      "end": 25.033,
+      "start": 23.24
+    }
+  ],
+  "fingerprint": {
+    "schema_version": "0.1",
+    "cut_rate_per_s": 0.3667,
+    "mean_shot_s": 2.5,
+    "shot_std_s": 1.102,
+    "pause_target_s": 0.36,
+    "emphasis": {
+      "mean_offset_s": -0.143,
+      "aligned_share": 0.182
+    },
+    "caption": {
+      "onset_offset_ms": 0,
+      "mean_duration_s": 1.2,
+      "max_words": 4,
+      "anchor_y": 0.78
+    },
+    "transitions": {
+      "hard": 1.0,
+      "jump": 0.0,
+      "dissolve": 0.0
+    },
+    "pacing_profile": [
+      0.6,
+      0.2,
+      0.4,
+      0.4,
+      0.2,
+      0.4
+    ]
+  }
+}

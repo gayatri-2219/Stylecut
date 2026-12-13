@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,Alignment,MarginL,MarginR,MarginV,Outline,Shadow
+Style: Default,Arial,21,&H00FFFFFF,&H00000000,&H00000000,1,5,40,40,0,3,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:02.58,Default,,0,0,0,,{\pos(427,374)}like children, information
+Dialogue: 0,0:00:02.60,0:00:03.58,Default,,0,0,0,,{\pos(427,374)}about you or
+Dialogue: 0,0:00:03.60,0:00:05.58,Default,,0,0,0,,{\pos(427,374)}start information like
+Dialogue: 0,0:00:05.60,0:00:07.74,Default,,0,0,0,,{\pos(427,374)}your home address
+Dialogue: 0,0:00:07.76,0:00:11.86,Default,,0,0,0,,{\pos(427,374)}and your ID
+Dialogue: 0,0:00:11.88,0:00:12.48,Default,,0,0,0,,{\pos(427,374)}number.
+Dialogue: 0,0:00:12.50,0:00:12.92,Default,,0,0,0,,{\pos(427,374)}Any of that
+Dialogue: 0,0:00:12.94,0:00:14.56,Default,,0,0,0,,{\pos(427,374)}information has been
+Dialogue: 0,0:00:14.58,0:00:16.22,Default,,0,0,0,,{\pos(427,374)}specially categorized and
+Dialogue: 0,0:00:16.24,0:00:17.46,Default,,0,0,0,,{\pos(427,374)}companies have to
+Dialogue: 0,0:00:17.48,0:00:18.56,Default,,0,0,0,,{\pos(427,374)}meet a certain,
+Dialogue: 0,0:00:18.58,0:00:19.02,Default,,0,0,0,,{\pos(427,374)}they have to
+Dialogue: 0,0:00:19.04,0:00:22.66,Default,,0,0,0,,{\pos(427,374)}justify according to
+Dialogue: 0,0:00:22.68,0:00:23.50,Default,,0,0,0,,{\pos(427,374)}a certain list
+Dialogue: 0,0:00:23.52,0:00:25.03,Default,,0,0,0,,{\pos(427,374)}of questions.

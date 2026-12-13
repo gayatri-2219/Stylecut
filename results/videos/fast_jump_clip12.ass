@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,Alignment,MarginL,MarginR,MarginV,Outline,Shadow
+Style: Default,Arial,21,&H00FFFFFF,&H00000000,&H00000000,1,5,40,40,0,3,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:00.82,Default,,0,0,0,,{\pos(427,345)}so much fun.
+Dialogue: 0,0:00:00.96,0:00:02.38,Default,,0,0,0,,{\pos(427,345)}I think it's
+Dialogue: 0,0:00:02.40,0:00:03.06,Default,,0,0,0,,{\pos(427,345)}a waste and
+Dialogue: 0,0:00:03.08,0:00:05.34,Default,,0,0,0,,{\pos(427,345)}people should continue
+Dialogue: 0,0:00:05.36,0:00:07.20,Default,,0,0,0,,{\pos(427,345)}writing articles and
+Dialogue: 0,0:00:07.22,0:00:08.32,Default,,0,0,0,,{\pos(427,345)}editing Wikipedia.
+Dialogue: 0,0:00:08.64,0:00:10.08,Default,,0,0,0,,{\pos(427,345)}For the organizers,
+Dialogue: 0,0:00:10.40,0:00:11.42,Default,,0,0,0,,{\pos(427,345)}for the teachers,
+Dialogue: 0,0:00:11.74,0:00:13.04,Default,,0,0,0,,{\pos(427,345)}one way to
+Dialogue: 0,0:00:13.06,0:00:14.66,Default,,0,0,0,,{\pos(427,345)}make sure that
+Dialogue: 0,0:00:14.68,0:00:15.61,Default,,0,0,0,,{\pos(427,345)}people would stay
+Dialogue: 0,0:00:15.63,0:00:17.83,Default,,0,0,0,,{\pos(427,345)}in Wikipedia is
+Dialogue: 0,0:00:17.85,0:00:18.35,Default,,0,0,0,,{\pos(427,345)}not to lose
+Dialogue: 0,0:00:18.37,0:00:19.11,Default,,0,0,0,,{\pos(427,345)}contact.
+Dialogue: 0,0:00:19.25,0:00:20.15,Default,,0,0,0,,{\pos(427,345)}Just...

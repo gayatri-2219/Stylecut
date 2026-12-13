@@ -1,0 +1,250 @@
+{
+  "video": "data/raw/clip11.mp4",
+  "segments": [
+    {
+      "src_in": 0.0,
+      "src_out": 0.704,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.0
+    },
+    {
+      "src_in": 0.704,
+      "src_out": 1.301,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.704
+    },
+    {
+      "src_in": 1.301,
+      "src_out": 6.892,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 1.301
+    },
+    {
+      "src_in": 6.892,
+      "src_out": 13.583,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 6.892
+    },
+    {
+      "src_in": 13.583,
+      "src_out": 15.122,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 13.583
+    },
+    {
+      "src_in": 15.122,
+      "src_out": 15.863,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 15.122
+    },
+    {
+      "src_in": 15.863,
+      "src_out": 17.68,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 15.863
+    },
+    {
+      "src_in": 18.68,
+      "src_out": 20.171,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 17.68
+    },
+    {
+      "src_in": 20.171,
+      "src_out": 22.602,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 19.171
+    },
+    {
+      "src_in": 22.602,
+      "src_out": 25.0333,
+      "zoom": 1.0,
+      "transition_after": null,
+      "dissolve_s": 0.0,
+      "out_start": 21.602
+    }
+  ],
+  "transitions_used": {
+    "hard": 1.0,
+    "jump": 0.0,
+    "dissolve": 0.0
+  },
+  "captions": [
+    {
+      "text": "And that's the part",
+      "onset": 0.0,
+      "word_end": 1.96,
+      "y": 0.78,
+      "end": 1.94,
+      "start": 0.0
+    },
+    {
+      "text": "of it that gives",
+      "onset": 1.96,
+      "word_end": 3.12,
+      "y": 0.78,
+      "end": 3.1,
+      "start": 1.96
+    },
+    {
+      "text": "the information regulatory position.",
+      "onset": 3.12,
+      "word_end": 7.16,
+      "y": 0.78,
+      "end": 7.16,
+      "start": 3.12
+    },
+    {
+      "text": "So she has certain",
+      "onset": 7.52,
+      "word_end": 8.88,
+      "y": 0.78,
+      "end": 8.86,
+      "start": 7.52
+    },
+    {
+      "text": "powers.",
+      "onset": 8.88,
+      "word_end": 9.24,
+      "y": 0.78,
+      "end": 9.44,
+      "start": 8.88
+    },
+    {
+      "text": "She can issue compliance",
+      "onset": 9.46,
+      "word_end": 11.76,
+      "y": 0.78,
+      "end": 11.74,
+      "start": 9.46
+    },
+    {
+      "text": "notices to companies that",
+      "onset": 11.76,
+      "word_end": 13.0,
+      "y": 0.78,
+      "end": 12.98,
+      "start": 11.76
+    },
+    {
+      "text": "don't meet the requirements",
+      "onset": 13.0,
+      "word_end": 14.54,
+      "y": 0.78,
+      "end": 14.52,
+      "start": 13.0
+    },
+    {
+      "text": "of the act,",
+      "onset": 14.54,
+      "word_end": 15.24,
+      "y": 0.78,
+      "end": 15.8,
+      "start": 14.54
+    },
+    {
+      "text": "even if the act",
+      "onset": 15.82,
+      "word_end": 16.94,
+      "y": 0.78,
+      "end": 16.92,
+      "start": 15.82
+    },
+    {
+      "text": "is an enforce.",
+      "onset": 16.94,
+      "word_end": 17.5,
+      "y": 0.78,
+      "end": 17.74,
+      "start": 16.94
+    },
+    {
+      "text": "Even if the act",
+      "onset": 18.86,
+      "word_end": 19.54,
+      "y": 0.78,
+      "end": 18.52,
+      "start": 17.86
+    },
+    {
+      "text": "is an enforce.",
+      "onset": 19.54,
+      "word_end": 20.1,
+      "y": 0.78,
+      "end": 19.44,
+      "start": 18.54
+    },
+    {
+      "text": "And she can take",
+      "onset": 20.46,
+      "word_end": 22.5,
+      "y": 0.78,
+      "end": 21.48,
+      "start": 19.46
+    },
+    {
+      "text": "class action lawsuits on",
+      "onset": 22.5,
+      "word_end": 24.34,
+      "y": 0.78,
+      "end": 23.32,
+      "start": 21.5
+    },
+    {
+      "text": "behalf of them.",
+      "onset": 24.34,
+      "word_end": 24.98,
+      "y": 0.78,
+      "end": 24.033,
+      "start": 23.34
+    }
+  ],
+  "fingerprint": {
+    "schema_version": "0.1",
+    "cut_rate_per_s": 0.3667,
+    "mean_shot_s": 2.5,
+    "shot_std_s": 1.102,
+    "pause_target_s": 0.36,
+    "emphasis": {
+      "mean_offset_s": -0.143,
+      "aligned_share": 0.182
+    },
+    "caption": {
+      "onset_offset_ms": 0,
+      "mean_duration_s": 1.2,
+      "max_words": 4,
+      "anchor_y": 0.78
+    },
+    "transitions": {
+      "hard": 1.0,
+      "jump": 0.0,
+      "dissolve": 0.0
+    },
+    "pacing_profile": [
+      0.6,
+      0.2,
+      0.4,
+      0.4,
+      0.2,
+      0.4
+    ]
+  }
+}

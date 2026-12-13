@@ -1,0 +1,298 @@
+{
+  "video": "data/raw/clip07.mp4",
+  "segments": [
+    {
+      "src_in": 0.0,
+      "src_out": 1.0,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.0
+    },
+    {
+      "src_in": 1.08,
+      "src_out": 2.84,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 1.0
+    },
+    {
+      "src_in": 3.16,
+      "src_out": 4.56,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 2.76
+    },
+    {
+      "src_in": 4.7,
+      "src_out": 6.98,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 4.16
+    },
+    {
+      "src_in": 7.3,
+      "src_out": 7.9,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 6.44
+    },
+    {
+      "src_in": 8.22,
+      "src_out": 10.3,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 7.04
+    },
+    {
+      "src_in": 10.94,
+      "src_out": 16.16,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 9.12
+    },
+    {
+      "src_in": 17.62,
+      "src_out": 19.765,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 14.34
+    },
+    {
+      "src_in": 19.765,
+      "src_out": 21.68,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 16.485
+    },
+    {
+      "src_in": 22.68,
+      "src_out": 24.05,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 18.4
+    },
+    {
+      "src_in": 24.05,
+      "src_out": 25.0,
+      "zoom": 1.0,
+      "transition_after": null,
+      "dissolve_s": 0.0,
+      "out_start": 19.77
+    }
+  ],
+  "transitions_used": {
+    "hard": 1.0,
+    "jump": 0.0,
+    "dissolve": 0.0
+  },
+  "captions": [
+    {
+      "text": "You've won a prize.",
+      "onset": 0.0,
+      "word_end": 0.82,
+      "y": 0.78,
+      "end": 1.16,
+      "start": 0.0
+    },
+    {
+      "text": "You've won the Ignobel",
+      "onset": 1.26,
+      "word_end": 2.32,
+      "y": 0.78,
+      "end": 2.22,
+      "start": 1.18
+    },
+    {
+      "text": "prize.",
+      "onset": 2.32,
+      "word_end": 2.66,
+      "y": 0.78,
+      "end": 2.92,
+      "start": 2.24
+    },
+    {
+      "text": "I said, the Ignobel",
+      "onset": 3.34,
+      "word_end": 3.96,
+      "y": 0.78,
+      "end": 3.54,
+      "start": 2.94
+    },
+    {
+      "text": "prize.",
+      "onset": 3.96,
+      "word_end": 4.38,
+      "y": 0.78,
+      "end": 4.32,
+      "start": 3.56
+    },
+    {
+      "text": "Shouldn't these methods come",
+      "onset": 4.88,
+      "word_end": 6.08,
+      "y": 0.78,
+      "end": 5.52,
+      "start": 4.34
+    },
+    {
+      "text": "from Stockholm?",
+      "onset": 6.08,
+      "word_end": 6.8,
+      "y": 0.78,
+      "end": 6.6,
+      "start": 5.54
+    },
+    {
+      "text": "No.",
+      "onset": 7.48,
+      "word_end": 7.72,
+      "y": 0.78,
+      "end": 7.2,
+      "start": 6.62
+    },
+    {
+      "text": "It came from Cambridge,",
+      "onset": 8.4,
+      "word_end": 9.48,
+      "y": 0.78,
+      "end": 8.28,
+      "start": 7.22
+    },
+    {
+      "text": "Massachusetts.",
+      "onset": 9.48,
+      "word_end": 10.12,
+      "y": 0.78,
+      "end": 9.28,
+      "start": 8.3
+    },
+    {
+      "text": "And the Ignobel prizes,",
+      "onset": 11.12,
+      "word_end": 12.04,
+      "y": 0.78,
+      "end": 10.4,
+      "start": 9.3
+    },
+    {
+      "text": "they honor achievements that",
+      "onset": 12.24,
+      "word_end": 13.74,
+      "y": 0.78,
+      "end": 11.9,
+      "start": 10.42
+    },
+    {
+      "text": "first make people laugh",
+      "onset": 13.74,
+      "word_end": 14.8,
+      "y": 0.78,
+      "end": 12.96,
+      "start": 11.92
+    },
+    {
+      "text": "and then make them",
+      "onset": 14.8,
+      "word_end": 15.72,
+      "y": 0.78,
+      "end": 13.88,
+      "start": 12.98
+    },
+    {
+      "text": "think.",
+      "onset": 15.72,
+      "word_end": 15.98,
+      "y": 0.78,
+      "end": 14.34,
+      "start": 13.9
+    },
+    {
+      "text": "And the goal is",
+      "onset": 17.8,
+      "word_end": 18.94,
+      "y": 0.78,
+      "end": 15.64,
+      "start": 14.52
+    },
+    {
+      "text": "to make more people",
+      "onset": 18.94,
+      "word_end": 20.46,
+      "y": 0.78,
+      "end": 17.16,
+      "start": 15.66
+    },
+    {
+      "text": "interested in science.",
+      "onset": 20.46,
+      "word_end": 21.5,
+      "y": 0.78,
+      "end": 18.4,
+      "start": 17.18
+    },
+    {
+      "text": "So I said, yes,",
+      "onset": 22.86,
+      "word_end": 23.86,
+      "y": 0.78,
+      "end": 19.92,
+      "start": 18.58
+    },
+    {
+      "text": "that's a nice prize.",
+      "onset": 24.22,
+      "word_end": 24.9,
+      "y": 0.78,
+      "end": 20.6,
+      "start": 19.94
+    },
+    {
+      "text": "You've won the Ignobel",
+      "onset": 24.9,
+      "word_end": 24.98,
+      "y": 0.78,
+      "end": 20.68,
+      "start": 20.62
+    }
+  ],
+  "fingerprint": {
+    "schema_version": "0.1",
+    "cut_rate_per_s": 0.3667,
+    "mean_shot_s": 2.5,
+    "shot_std_s": 1.102,
+    "pause_target_s": 0.36,
+    "emphasis": {
+      "mean_offset_s": -0.143,
+      "aligned_share": 0.182
+    },
+    "caption": {
+      "onset_offset_ms": 0,
+      "mean_duration_s": 1.2,
+      "max_words": 4,
+      "anchor_y": 0.78
+    },
+    "transitions": {
+      "hard": 1.0,
+      "jump": 0.0,
+      "dissolve": 0.0
+    },
+    "pacing_profile": [
+      0.6,
+      0.2,
+      0.4,
+      0.4,
+      0.2,
+      0.4
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,Alignment,MarginL,MarginR,MarginV,Outline,Shadow
+Style: Default,Arial,21,&H00FFFFFF,&H00000000,&H00000000,1,5,40,40,0,3,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:01.02,Default,,0,0,0,,{\pos(427,345)}much, you know,
+Dialogue: 0,0:00:01.14,0:00:02.12,Default,,0,0,0,,{\pos(427,345)}to actually knowledge,
+Dialogue: 0,0:00:02.14,0:00:02.94,Default,,0,0,0,,{\pos(427,345)}I can just,
+Dialogue: 0,0:00:02.96,0:00:03.44,Default,,0,0,0,,{\pos(427,345)}you know, punch
+Dialogue: 0,0:00:03.46,0:00:03.98,Default,,0,0,0,,{\pos(427,345)}in the words
+Dialogue: 0,0:00:04.00,0:00:05.01,Default,,0,0,0,,{\pos(427,345)}and, you know,
+Dialogue: 0,0:00:05.22,0:00:05.68,Default,,0,0,0,,{\pos(427,345)}I get what
+Dialogue: 0,0:00:05.70,0:00:06.28,Default,,0,0,0,,{\pos(427,345)}I want.
+Dialogue: 0,0:00:06.30,0:00:07.38,Default,,0,0,0,,{\pos(427,345)}So, that is
+Dialogue: 0,0:00:07.40,0:00:08.22,Default,,0,0,0,,{\pos(427,345)}what is amazing
+Dialogue: 0,0:00:08.24,0:00:09.18,Default,,0,0,0,,{\pos(427,345)}about Wikipedia.
+Dialogue: 0,0:00:09.20,0:00:10.08,Default,,0,0,0,,{\pos(427,345)}I love so
+Dialogue: 0,0:00:10.10,0:00:10.68,Default,,0,0,0,,{\pos(427,345)}much.
+Dialogue: 0,0:00:10.70,0:00:10.92,Default,,0,0,0,,{\pos(427,345)}I've been a
+Dialogue: 0,0:00:10.94,0:00:11.52,Default,,0,0,0,,{\pos(427,345)}huge team, you
+Dialogue: 0,0:00:11.54,0:00:12.68,Default,,0,0,0,,{\pos(427,345)}know, I get
+Dialogue: 0,0:00:12.70,0:00:13.42,Default,,0,0,0,,{\pos(427,345)}a lot of
+Dialogue: 0,0:00:13.44,0:00:14.88,Default,,0,0,0,,{\pos(427,345)}information about Wikipedia
+Dialogue: 0,0:00:14.90,0:00:16.36,Default,,0,0,0,,{\pos(427,345)}as it's been
+Dialogue: 0,0:00:16.38,0:00:17.42,Default,,0,0,0,,{\pos(427,345)}amazing, I've been
+Dialogue: 0,0:00:17.44,0:00:18.14,Default,,0,0,0,,{\pos(427,345)}able to achieve
+Dialogue: 0,0:00:18.16,0:00:19.44,Default,,0,0,0,,{\pos(427,345)}a lot through
+Dialogue: 0,0:00:19.46,0:00:20.36,Default,,0,0,0,,{\pos(427,345)}the knowledge that
+Dialogue: 0,0:00:20.38,0:00:21.62,Default,,0,0,0,,{\pos(427,345)}I've gained through
+Dialogue: 0,0:00:21.64,0:00:22.38,Default,,0,0,0,,{\pos(427,345)}Wikipedia.
+Dialogue: 0,0:00:22.52,0:00:23.02,Default,,0,0,0,,{\pos(427,345)}And it's even
+Dialogue: 0,0:00:23.04,0:00:24.05,Default,,0,0,0,,{\pos(427,345)}more exciting.

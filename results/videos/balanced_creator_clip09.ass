@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,Alignment,MarginL,MarginR,MarginV,Outline,Shadow
+Style: Default,Arial,21,&H00FFFFFF,&H00000000,&H00000000,1,5,40,40,0,3,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:01.00,Default,,0,0,0,,{\pos(427,374)}I mean, so
+Dialogue: 0,0:00:01.02,0:00:01.90,Default,,0,0,0,,{\pos(427,374)}being able to
+Dialogue: 0,0:00:01.92,0:00:02.88,Default,,0,0,0,,{\pos(427,374)}actually contribute the
+Dialogue: 0,0:00:02.90,0:00:03.62,Default,,0,0,0,,{\pos(427,374)}knowledge that I
+Dialogue: 0,0:00:03.64,0:00:04.88,Default,,0,0,0,,{\pos(427,374)}have is also
+Dialogue: 0,0:00:04.90,0:00:06.00,Default,,0,0,0,,{\pos(427,374)}an exciting part
+Dialogue: 0,0:00:06.02,0:00:07.20,Default,,0,0,0,,{\pos(427,374)}of Wikipedia.
+Dialogue: 0,0:00:07.22,0:00:08.88,Default,,0,0,0,,{\pos(427,374)}So what do
+Dialogue: 0,0:00:08.90,0:00:09.30,Default,,0,0,0,,{\pos(427,374)}I do for
+Dialogue: 0,0:00:09.32,0:00:10.07,Default,,0,0,0,,{\pos(427,374)}Wikipedia?
+Dialogue: 0,0:00:10.12,0:00:11.00,Default,,0,0,0,,{\pos(427,374)}Well, I've been
+Dialogue: 0,0:00:11.02,0:00:11.96,Default,,0,0,0,,{\pos(427,374)}editing Wikipedia for
+Dialogue: 0,0:00:11.98,0:00:12.56,Default,,0,0,0,,{\pos(427,374)}a while since
+Dialogue: 0,0:00:12.58,0:00:15.12,Default,,0,0,0,,{\pos(427,374)}2011 and I've
+Dialogue: 0,0:00:15.14,0:00:15.80,Default,,0,0,0,,{\pos(427,374)}been very interested
+Dialogue: 0,0:00:15.82,0:00:17.36,Default,,0,0,0,,{\pos(427,374)}in African cinema
+Dialogue: 0,0:00:17.38,0:00:19.26,Default,,0,0,0,,{\pos(427,374)}and African arts
+Dialogue: 0,0:00:19.28,0:00:20.58,Default,,0,0,0,,{\pos(427,374)}and general.
+Dialogue: 0,0:00:20.60,0:00:21.48,Default,,0,0,0,,{\pos(427,374)}And that's basically
+Dialogue: 0,0:00:21.50,0:00:22.26,Default,,0,0,0,,{\pos(427,374)}what I contribute
+Dialogue: 0,0:00:22.28,0:00:23.39,Default,,0,0,0,,{\pos(427,374)}about.

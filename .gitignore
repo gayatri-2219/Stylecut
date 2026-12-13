@@ -1,0 +1,11 @@
+.venv/
+backups/
+downloads/
+__pycache__/
+*.py[cod]
+.DS_Store
+paperstyle/main.log
+*.aux
+*.bbl
+*.blg
+*.out

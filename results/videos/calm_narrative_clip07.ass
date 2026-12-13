@@ -1,0 +1,28 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,Alignment,MarginL,MarginR,MarginV,Outline,Shadow
+Style: Default,Arial,21,&H00FFFFFF,&H00000000,&H00000000,1,5,40,40,0,3,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.03,0:00:01.27,Default,,0,0,0,,{\pos(427,403)}You've won a prize.
+Dialogue: 0,0:00:01.29,0:00:03.11,Default,,0,0,0,,{\pos(427,403)}You've won the Ignobel prize.
+Dialogue: 0,0:00:03.13,0:00:04.31,Default,,0,0,0,,{\pos(427,403)}I said, the Ignobel prize.
+Dialogue: 0,0:00:04.33,0:00:05.87,Default,,0,0,0,,{\pos(427,403)}Shouldn't these methods come from
+Dialogue: 0,0:00:05.89,0:00:06.67,Default,,0,0,0,,{\pos(427,403)}Stockholm?
+Dialogue: 0,0:00:06.69,0:00:07.59,Default,,0,0,0,,{\pos(427,403)}No.
+Dialogue: 0,0:00:07.61,0:00:09.74,Default,,0,0,0,,{\pos(427,403)}It came from Cambridge, Massachusetts.
+Dialogue: 0,0:00:09.77,0:00:10.95,Default,,0,0,0,,{\pos(427,403)}And the Ignobel prizes, they
+Dialogue: 0,0:00:10.97,0:00:12.91,Default,,0,0,0,,{\pos(427,403)}honor achievements that first make
+Dialogue: 0,0:00:12.93,0:00:14.15,Default,,0,0,0,,{\pos(427,403)}people laugh and then make
+Dialogue: 0,0:00:14.17,0:00:14.77,Default,,0,0,0,,{\pos(427,403)}them think.
+Dialogue: 0,0:00:14.79,0:00:16.11,Default,,0,0,0,,{\pos(427,403)}And the goal is to
+Dialogue: 0,0:00:16.13,0:00:18.15,Default,,0,0,0,,{\pos(427,403)}make more people interested in
+Dialogue: 0,0:00:18.17,0:00:18.91,Default,,0,0,0,,{\pos(427,403)}science.
+Dialogue: 0,0:00:18.93,0:00:20.45,Default,,0,0,0,,{\pos(427,403)}So I said, yes, that's
+Dialogue: 0,0:00:20.47,0:00:20.95,Default,,0,0,0,,{\pos(427,403)}a nice prize.
+Dialogue: 0,0:00:20.97,0:00:21.04,Default,,0,0,0,,{\pos(427,403)}You've won the Ignobel prize.

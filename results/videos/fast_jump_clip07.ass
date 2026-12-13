@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,Alignment,MarginL,MarginR,MarginV,Outline,Shadow
+Style: Default,Arial,21,&H00FFFFFF,&H00000000,&H00000000,1,5,40,40,0,3,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:00.42,Default,,0,0,0,,{\pos(427,345)}You've won a
+Dialogue: 0,0:00:00.44,0:00:01.12,Default,,0,0,0,,{\pos(427,345)}prize.
+Dialogue: 0,0:00:01.14,0:00:01.70,Default,,0,0,0,,{\pos(427,345)}You've won the
+Dialogue: 0,0:00:01.72,0:00:02.73,Default,,0,0,0,,{\pos(427,345)}Ignobel prize.
+Dialogue: 0,0:00:02.90,0:00:03.16,Default,,0,0,0,,{\pos(427,345)}I said, the
+Dialogue: 0,0:00:03.18,0:00:04.16,Default,,0,0,0,,{\pos(427,345)}Ignobel prize.
+Dialogue: 0,0:00:04.30,0:00:05.14,Default,,0,0,0,,{\pos(427,345)}Shouldn't these methods
+Dialogue: 0,0:00:05.16,0:00:06.26,Default,,0,0,0,,{\pos(427,345)}come from Stockholm?
+Dialogue: 0,0:00:06.58,0:00:07.16,Default,,0,0,0,,{\pos(427,345)}No.
+Dialogue: 0,0:00:07.18,0:00:07.84,Default,,0,0,0,,{\pos(427,345)}It came from
+Dialogue: 0,0:00:07.86,0:00:08.94,Default,,0,0,0,,{\pos(427,345)}Cambridge, Massachusetts.
+Dialogue: 0,0:00:09.26,0:00:09.74,Default,,0,0,0,,{\pos(427,345)}And the Ignobel
+Dialogue: 0,0:00:09.76,0:00:10.74,Default,,0,0,0,,{\pos(427,345)}prizes, they honor
+Dialogue: 0,0:00:10.76,0:00:12.18,Default,,0,0,0,,{\pos(427,345)}achievements that first
+Dialogue: 0,0:00:12.20,0:00:12.92,Default,,0,0,0,,{\pos(427,345)}make people laugh
+Dialogue: 0,0:00:12.94,0:00:13.64,Default,,0,0,0,,{\pos(427,345)}and then make
+Dialogue: 0,0:00:13.66,0:00:14.34,Default,,0,0,0,,{\pos(427,345)}them think.
+Dialogue: 0,0:00:14.48,0:00:15.34,Default,,0,0,0,,{\pos(427,345)}And the goal
+Dialogue: 0,0:00:15.36,0:00:16.04,Default,,0,0,0,,{\pos(427,345)}is to make
+Dialogue: 0,0:00:16.06,0:00:17.54,Default,,0,0,0,,{\pos(427,345)}more people interested
+Dialogue: 0,0:00:17.56,0:00:18.40,Default,,0,0,0,,{\pos(427,345)}in science.
+Dialogue: 0,0:00:18.54,0:00:19.42,Default,,0,0,0,,{\pos(427,345)}So I said,
+Dialogue: 0,0:00:19.44,0:00:20.14,Default,,0,0,0,,{\pos(427,345)}yes, that's a
+Dialogue: 0,0:00:20.16,0:00:20.56,Default,,0,0,0,,{\pos(427,345)}nice prize.
+Dialogue: 0,0:00:20.58,0:00:20.64,Default,,0,0,0,,{\pos(427,345)}You've won the
+Dialogue: 0,0:00:20.66,0:00:20.72,Default,,0,0,0,,{\pos(427,345)}Ignobel prize.

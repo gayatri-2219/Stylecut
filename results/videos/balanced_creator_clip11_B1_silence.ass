@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,Alignment,MarginL,MarginR,MarginV,Outline,Shadow
+Style: Default,Arial,21,&H00FFFFFF,&H00000000,&H00000000,1,5,40,40,0,3,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:01.94,Default,,0,0,0,,{\pos(427,374)}And that's the part
+Dialogue: 0,0:00:01.96,0:00:03.10,Default,,0,0,0,,{\pos(427,374)}of it that gives
+Dialogue: 0,0:00:03.12,0:00:07.16,Default,,0,0,0,,{\pos(427,374)}the information regulatory position.
+Dialogue: 0,0:00:07.52,0:00:08.86,Default,,0,0,0,,{\pos(427,374)}So she has certain
+Dialogue: 0,0:00:08.88,0:00:09.44,Default,,0,0,0,,{\pos(427,374)}powers.
+Dialogue: 0,0:00:09.46,0:00:11.74,Default,,0,0,0,,{\pos(427,374)}She can issue compliance
+Dialogue: 0,0:00:11.76,0:00:12.98,Default,,0,0,0,,{\pos(427,374)}notices to companies that
+Dialogue: 0,0:00:13.00,0:00:14.52,Default,,0,0,0,,{\pos(427,374)}don't meet the requirements
+Dialogue: 0,0:00:14.54,0:00:15.80,Default,,0,0,0,,{\pos(427,374)}of the act,
+Dialogue: 0,0:00:15.82,0:00:16.92,Default,,0,0,0,,{\pos(427,374)}even if the act
+Dialogue: 0,0:00:16.94,0:00:18.10,Default,,0,0,0,,{\pos(427,374)}is an enforce.
+Dialogue: 0,0:00:18.22,0:00:18.88,Default,,0,0,0,,{\pos(427,374)}Even if the act
+Dialogue: 0,0:00:18.90,0:00:19.80,Default,,0,0,0,,{\pos(427,374)}is an enforce.
+Dialogue: 0,0:00:19.82,0:00:21.84,Default,,0,0,0,,{\pos(427,374)}And she can take
+Dialogue: 0,0:00:21.86,0:00:23.68,Default,,0,0,0,,{\pos(427,374)}class action lawsuits on
+Dialogue: 0,0:00:23.70,0:00:24.39,Default,,0,0,0,,{\pos(427,374)}behalf of them.

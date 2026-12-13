@@ -1,0 +1,218 @@
+{
+  "video": "data/raw/clip06.mp4",
+  "segments": [
+    {
+      "src_in": 0.0,
+      "src_out": 0.703,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.0
+    },
+    {
+      "src_in": 0.703,
+      "src_out": 1.3,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.703
+    },
+    {
+      "src_in": 1.3,
+      "src_out": 6.883,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 1.3
+    },
+    {
+      "src_in": 6.883,
+      "src_out": 15.102,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 6.883
+    },
+    {
+      "src_in": 15.102,
+      "src_out": 15.842,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 15.102
+    },
+    {
+      "src_in": 15.842,
+      "src_out": 20.144,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 15.842
+    },
+    {
+      "src_in": 20.144,
+      "src_out": 22.571,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 20.144
+    },
+    {
+      "src_in": 22.571,
+      "src_out": 25.0,
+      "zoom": 1.0,
+      "transition_after": null,
+      "dissolve_s": 0.0,
+      "out_start": 22.571
+    }
+  ],
+  "transitions_used": {
+    "hard": 1.0,
+    "jump": 0.0,
+    "dissolve": 0.0
+  },
+  "captions": [
+    {
+      "text": "to decide to do",
+      "onset": 0.0,
+      "word_end": 1.7,
+      "y": 0.78,
+      "end": 1.68,
+      "start": 0.0
+    },
+    {
+      "text": "that, because I couldn't",
+      "onset": 1.7,
+      "word_end": 3.52,
+      "y": 0.78,
+      "end": 3.5,
+      "start": 1.7
+    },
+    {
+      "text": "explain this behavior.",
+      "onset": 3.52,
+      "word_end": 5.0,
+      "y": 0.78,
+      "end": 5.32,
+      "start": 3.52
+    },
+    {
+      "text": "I could tell the",
+      "onset": 5.98,
+      "word_end": 6.98,
+      "y": 0.78,
+      "end": 6.96,
+      "start": 5.98
+    },
+    {
+      "text": "story in a bar",
+      "onset": 6.98,
+      "word_end": 7.94,
+      "y": 0.78,
+      "end": 7.92,
+      "start": 6.98
+    },
+    {
+      "text": "at the birthday party",
+      "onset": 7.94,
+      "word_end": 9.14,
+      "y": 0.78,
+      "end": 9.12,
+      "start": 7.94
+    },
+    {
+      "text": "at the coffee machine,",
+      "onset": 9.14,
+      "word_end": 9.96,
+      "y": 0.78,
+      "end": 10.14,
+      "start": 9.14
+    },
+    {
+      "text": "but I couldn't share",
+      "onset": 10.16,
+      "word_end": 11.68,
+      "y": 0.78,
+      "end": 11.66,
+      "start": 10.16
+    },
+    {
+      "text": "it with my peers.",
+      "onset": 11.68,
+      "word_end": 12.56,
+      "y": 0.78,
+      "end": 13.12,
+      "start": 11.68
+    },
+    {
+      "text": "In the end I",
+      "onset": 13.14,
+      "word_end": 13.68,
+      "y": 0.78,
+      "end": 13.66,
+      "start": 13.14
+    },
+    {
+      "text": "did it.",
+      "onset": 13.68,
+      "word_end": 14.04,
+      "y": 0.78,
+      "end": 14.02,
+      "start": 13.68
+    },
+    {
+      "text": "The first case of",
+      "onset": 14.04,
+      "word_end": 16.3,
+      "y": 0.78,
+      "end": 16.28,
+      "start": 14.04
+    },
+    {
+      "text": "a sexual necrophilia and",
+      "onset": 16.3,
+      "word_end": 17.68,
+      "y": 0.78,
+      "end": 17.66,
+      "start": 16.3
+    },
+    {
+      "text": "a maloduck.",
+      "onset": 17.68,
+      "word_end": 18.24,
+      "y": 0.78,
+      "end": 19.48,
+      "start": 17.68
+    }
+  ],
+  "fingerprint": {
+    "schema_version": "0.1",
+    "cut_rate_per_s": 0.2667,
+    "mean_shot_s": 3.333,
+    "shot_std_s": 0.743,
+    "pause_target_s": 0.72,
+    "emphasis": {
+      "mean_offset_s": 0.187,
+      "aligned_share": 0.0
+    },
+    "caption": {
+      "onset_offset_ms": 0,
+      "mean_duration_s": 1.2,
+      "max_words": 4,
+      "anchor_y": 0.78
+    },
+    "transitions": {
+      "hard": 1.0,
+      "jump": 0.0,
+      "dissolve": 0.0
+    },
+    "pacing_profile": [
+      0.2,
+      0.4,
+      0.2,
+      0.4,
+      0.2,
+      0.2
+    ]
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "video": "data/raw/clip09.mp4",
+  "segments": [
+    {
+      "src_in": 0.0,
+      "src_out": 0.704,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.0
+    },
+    {
+      "src_in": 0.704,
+      "src_out": 1.301,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.704
+    },
+    {
+      "src_in": 1.301,
+      "src_out": 6.72,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 1.301
+    },
+    {
+      "src_in": 7.4,
+      "src_out": 15.863,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 6.72
+    },
+    {
+      "src_in": 15.863,
+      "src_out": 20.171,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 15.183
+    },
+    {
+      "src_in": 20.171,
+      "src_out": 25.0333,
+      "zoom": 1.0,
+      "transition_after": null,
+      "dissolve_s": 0.0,
+      "out_start": 19.491
+    }
+  ],
+  "transitions_used": {
+    "hard": 1.0,
+    "jump": 0.0,
+    "dissolve": 0.0
+  },
+  "captions": [
+    {
+      "text": "I mean, so being",
+      "onset": 0.0,
+      "word_end": 1.5,
+      "y": 0.78,
+      "end": 1.48,
+      "start": 0.0
+    },
+    {
+      "text": "able to actually contribute",
+      "onset": 1.5,
+      "word_end": 2.64,
+      "y": 0.78,
+      "end": 2.62,
+      "start": 1.5
+    },
+    {
+      "text": "the knowledge that I",
+      "onset": 2.64,
+      "word_end": 3.64,
+      "y": 0.78,
+      "end": 3.62,
+      "start": 2.64
+    },
+    {
+      "text": "have is also an",
+      "onset": 3.64,
+      "word_end": 5.14,
+      "y": 0.78,
+      "end": 5.12,
+      "start": 3.64
+    },
+    {
+      "text": "exciting part of Wikipedia.",
+      "onset": 5.14,
+      "word_end": 6.5,
+      "y": 0.78,
+      "end": 6.72,
+      "start": 5.14
+    },
+    {
+      "text": "So what do I",
+      "onset": 7.62,
+      "word_end": 9.4,
+      "y": 0.78,
+      "end": 8.7,
+      "start": 6.94
+    },
+    {
+      "text": "do for Wikipedia?",
+      "onset": 9.4,
+      "word_end": 10.08,
+      "y": 0.78,
+      "end": 10.52,
+      "start": 8.72
+    },
+    {
+      "text": "Well, I've been editing",
+      "onset": 11.76,
+      "word_end": 12.96,
+      "y": 0.78,
+      "end": 12.26,
+      "start": 11.08
+    },
+    {
+      "text": "Wikipedia for a while",
+      "onset": 12.96,
+      "word_end": 13.9,
+      "y": 0.78,
+      "end": 13.2,
+      "start": 12.28
+    },
+    {
+      "text": "since 2011 and I've",
+      "onset": 13.9,
+      "word_end": 16.78,
+      "y": 0.78,
+      "end": 16.08,
+      "start": 13.22
+    },
+    {
+      "text": "been very interested in",
+      "onset": 16.78,
+      "word_end": 17.88,
+      "y": 0.78,
+      "end": 17.18,
+      "start": 16.1
+    },
+    {
+      "text": "African cinema and African",
+      "onset": 17.88,
+      "word_end": 20.42,
+      "y": 0.78,
+      "end": 19.72,
+      "start": 17.2
+    },
+    {
+      "text": "arts and general.",
+      "onset": 20.42,
+      "word_end": 21.64,
+      "y": 0.78,
+      "end": 21.54,
+      "start": 19.74
+    },
+    {
+      "text": "And that's basically what",
+      "onset": 22.24,
+      "word_end": 23.44,
+      "y": 0.78,
+      "end": 22.74,
+      "start": 21.56
+    },
+    {
+      "text": "I contribute about.",
+      "onset": 23.44,
+      "word_end": 24.28,
+      "y": 0.78,
+      "end": 24.353,
+      "start": 22.76
+    }
+  ],
+  "fingerprint": {
+    "schema_version": "0.1",
+    "cut_rate_per_s": 0.2,
+    "mean_shot_s": 4.286,
+    "shot_std_s": 1.745,
+    "pause_target_s": 0.44,
+    "emphasis": {
+      "mean_offset_s": 0.123,
+      "aligned_share": 0.0
+    },
+    "caption": {
+      "onset_offset_ms": 0,
+      "mean_duration_s": 1.2,
+      "max_words": 4,
+      "anchor_y": 0.78
+    },
+    "transitions": {
+      "hard": 1.0,
+      "jump": 0.0,
+      "dissolve": 0.0
+    },
+    "pacing_profile": [
+      0.2,
+      0.0,
+      0.2,
+      0.4,
+      0.2,
+      0.2
+    ]
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "video": "data/raw/clip06.mp4",
+  "segments": [
+    {
+      "src_in": 0.0,
+      "src_out": 1.28,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.0
+    },
+    {
+      "src_in": 1.28,
+      "src_out": 2.14,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 1.28
+    },
+    {
+      "src_in": 2.24,
+      "src_out": 5.18,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 2.14
+    },
+    {
+      "src_in": 5.8,
+      "src_out": 12.74,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 5.08
+    },
+    {
+      "src_in": 12.96,
+      "src_out": 14.66,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 12.02
+    },
+    {
+      "src_in": 14.66,
+      "src_out": 25.0,
+      "zoom": 1.0,
+      "transition_after": null,
+      "dissolve_s": 0.0,
+      "out_start": 13.72
+    }
+  ],
+  "transitions_used": {
+    "hard": 1.0,
+    "jump": 0.0,
+    "dissolve": 0.0
+  },
+  "captions": [
+    {
+      "text": "to decide to do",
+      "onset": 0.0,
+      "word_end": 1.7,
+      "y": 0.78,
+      "end": 1.68,
+      "start": 0.0
+    },
+    {
+      "text": "that, because I couldn't",
+      "onset": 1.7,
+      "word_end": 3.52,
+      "y": 0.78,
+      "end": 3.4,
+      "start": 1.7
+    },
+    {
+      "text": "explain this behavior.",
+      "onset": 3.52,
+      "word_end": 5.0,
+      "y": 0.78,
+      "end": 5.08,
+      "start": 3.42
+    },
+    {
+      "text": "I could tell the",
+      "onset": 5.98,
+      "word_end": 6.98,
+      "y": 0.78,
+      "end": 6.24,
+      "start": 5.26
+    },
+    {
+      "text": "story in a bar",
+      "onset": 6.98,
+      "word_end": 7.94,
+      "y": 0.78,
+      "end": 7.2,
+      "start": 6.26
+    },
+    {
+      "text": "at the birthday party",
+      "onset": 7.94,
+      "word_end": 9.14,
+      "y": 0.78,
+      "end": 8.4,
+      "start": 7.22
+    },
+    {
+      "text": "at the coffee machine,",
+      "onset": 9.14,
+      "word_end": 9.96,
+      "y": 0.78,
+      "end": 9.42,
+      "start": 8.42
+    },
+    {
+      "text": "but I couldn't share",
+      "onset": 10.16,
+      "word_end": 11.68,
+      "y": 0.78,
+      "end": 10.94,
+      "start": 9.44
+    },
+    {
+      "text": "it with my peers.",
+      "onset": 11.68,
+      "word_end": 12.56,
+      "y": 0.78,
+      "end": 12.18,
+      "start": 10.96
+    },
+    {
+      "text": "In the end I",
+      "onset": 13.14,
+      "word_end": 13.68,
+      "y": 0.78,
+      "end": 12.72,
+      "start": 12.2
+    },
+    {
+      "text": "did it.",
+      "onset": 13.68,
+      "word_end": 14.04,
+      "y": 0.78,
+      "end": 13.08,
+      "start": 12.74
+    },
+    {
+      "text": "The first case of",
+      "onset": 14.04,
+      "word_end": 16.3,
+      "y": 0.78,
+      "end": 15.34,
+      "start": 13.1
+    },
+    {
+      "text": "a sexual necrophilia and",
+      "onset": 16.3,
+      "word_end": 17.68,
+      "y": 0.78,
+      "end": 16.72,
+      "start": 15.36
+    },
+    {
+      "text": "a maloduck.",
+      "onset": 17.68,
+      "word_end": 18.24,
+      "y": 0.78,
+      "end": 18.54,
+      "start": 16.74
+    }
+  ],
+  "fingerprint": {
+    "schema_version": "0.1",
+    "cut_rate_per_s": 0.3667,
+    "mean_shot_s": 2.5,
+    "shot_std_s": 1.102,
+    "pause_target_s": 0.36,
+    "emphasis": {
+      "mean_offset_s": -0.143,
+      "aligned_share": 0.182
+    },
+    "caption": {
+      "onset_offset_ms": 0,
+      "mean_duration_s": 1.2,
+      "max_words": 4,
+      "anchor_y": 0.78
+    },
+    "transitions": {
+      "hard": 1.0,
+      "jump": 0.0,
+      "dissolve": 0.0
+    },
+    "pacing_profile": [
+      0.6,
+      0.2,
+      0.4,
+      0.4,
+      0.2,
+      0.4
+    ]
+  }
+}

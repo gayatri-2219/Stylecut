@@ -1,0 +1,65 @@
+{
+  "train_station.mp4": {
+    "keywords": [
+      "train",
+      "station",
+      "rail",
+      "commute",
+      "travel",
+      "platform"
+    ]
+  },
+  "wikipedia_writing.mp4": {
+    "keywords": [
+      "wikipedia",
+      "write",
+      "writing",
+      "article",
+      "edit",
+      "knowledge"
+    ]
+  },
+  "keyboard_typing.mp4": {
+    "keywords": [
+      "keyboard",
+      "type",
+      "typing",
+      "information",
+      "computer",
+      "data",
+      "software"
+    ]
+  },
+  "library_books.mp4": {
+    "keywords": [
+      "library",
+      "book",
+      "books",
+      "learn",
+      "knowledge",
+      "study",
+      "regulatory"
+    ]
+  },
+  "city_street.mp4": {
+    "keywords": [
+      "city",
+      "street",
+      "address",
+      "home",
+      "station",
+      "building",
+      "town"
+    ]
+  },
+  "crowd_people.mp4": {
+    "keywords": [
+      "crowd",
+      "people",
+      "group",
+      "attend",
+      "public",
+      "wisdom"
+    ]
+  }
+}

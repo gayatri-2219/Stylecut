@@ -1,0 +1,396 @@
+{
+  "video": "data/raw/clip04.mp4",
+  "segments": [
+    {
+      "src_in": 0.0,
+      "src_out": 0.59,
+      "zoom": 1.0,
+      "transition_after": "jump",
+      "dissolve_s": 0.0,
+      "out_start": 0.0
+    },
+    {
+      "src_in": 0.59,
+      "src_out": 1.1,
+      "zoom": 1.12,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.59
+    },
+    {
+      "src_in": 1.1,
+      "src_out": 2.1,
+      "zoom": 1.12,
+      "transition_after": "jump",
+      "dissolve_s": 0.0,
+      "out_start": 1.1
+    },
+    {
+      "src_in": 2.1,
+      "src_out": 2.91,
+      "zoom": 1.0,
+      "transition_after": "jump",
+      "dissolve_s": 0.0,
+      "out_start": 2.1
+    },
+    {
+      "src_in": 2.91,
+      "src_out": 4.49,
+      "zoom": 1.12,
+      "transition_after": "jump",
+      "dissolve_s": 0.0,
+      "out_start": 2.91
+    },
+    {
+      "src_in": 4.49,
+      "src_out": 5.13,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 4.49
+    },
+    {
+      "src_in": 5.13,
+      "src_out": 6.19,
+      "zoom": 1.0,
+      "transition_after": "jump",
+      "dissolve_s": 0.0,
+      "out_start": 5.13
+    },
+    {
+      "src_in": 6.19,
+      "src_out": 6.66,
+      "zoom": 1.12,
+      "transition_after": "jump",
+      "dissolve_s": 0.0,
+      "out_start": 6.19
+    },
+    {
+      "src_in": 6.78,
+      "src_out": 9.21,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 6.66,
+      "broll": {
+        "path": "data/broll/wikipedia_writing.mp4",
+        "name": "wikipedia_writing",
+        "matched": [
+          "wikipedia"
+        ]
+      }
+    },
+    {
+      "src_in": 9.21,
+      "src_out": 10.77,
+      "zoom": 1.0,
+      "transition_after": "jump",
+      "dissolve_s": 0.0,
+      "out_start": 9.09
+    },
+    {
+      "src_in": 10.77,
+      "src_out": 11.65,
+      "zoom": 1.12,
+      "transition_after": "jump",
+      "dissolve_s": 0.0,
+      "out_start": 10.65
+    },
+    {
+      "src_in": 11.65,
+      "src_out": 12.26,
+      "zoom": 1.0,
+      "transition_after": "jump",
+      "dissolve_s": 0.0,
+      "out_start": 11.53
+    },
+    {
+      "src_in": 12.26,
+      "src_out": 17.27,
+      "zoom": 1.12,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 12.14
+    },
+    {
+      "src_in": 17.27,
+      "src_out": 22.5,
+      "zoom": 1.12,
+      "transition_after": "jump",
+      "dissolve_s": 0.0,
+      "out_start": 17.15,
+      "broll": {
+        "path": "data/broll/library_books.mp4",
+        "name": "library_books",
+        "matched": [
+          "knowledge",
+          "wikipedia"
+        ]
+      }
+    },
+    {
+      "src_in": 22.82,
+      "src_out": 25.0333,
+      "zoom": 1.0,
+      "transition_after": null,
+      "dissolve_s": 0.0,
+      "out_start": 22.38
+    }
+  ],
+  "transitions_used": {
+    "hard": 0.2857,
+    "jump": 0.7143,
+    "dissolve": 0.0
+  },
+  "caption_vibe": "energetic",
+  "captions": [
+    {
+      "text": "much, you know,",
+      "onset": 0.0,
+      "word_end": 1.02,
+      "y": 0.72,
+      "end": 1.02,
+      "start": 0.0
+    },
+    {
+      "text": "to actually knowledge,",
+      "onset": 1.141,
+      "word_end": 2.02,
+      "y": 0.72,
+      "end": 2.121,
+      "start": 1.141
+    },
+    {
+      "text": "I can just,",
+      "onset": 2.141,
+      "word_end": 2.82,
+      "y": 0.72,
+      "end": 2.941,
+      "start": 2.141
+    },
+    {
+      "text": "you know, punch",
+      "onset": 2.961,
+      "word_end": 3.5,
+      "y": 0.72,
+      "end": 3.441,
+      "start": 2.961
+    },
+    {
+      "text": "in the words",
+      "onset": 3.461,
+      "word_end": 4.04,
+      "y": 0.72,
+      "end": 3.981,
+      "start": 3.461
+    },
+    {
+      "text": "and, you know,",
+      "onset": 4.001,
+      "word_end": 5.0,
+      "y": 0.72,
+      "end": 5.011,
+      "start": 4.001
+    },
+    {
+      "text": "I get what",
+      "onset": 5.221,
+      "word_end": 5.74,
+      "y": 0.72,
+      "end": 5.681,
+      "start": 5.221
+    },
+    {
+      "text": "I want.",
+      "onset": 5.7010000000000005,
+      "word_end": 6.04,
+      "y": 0.72,
+      "end": 6.281,
+      "start": 5.701
+    },
+    {
+      "text": "So, that is",
+      "onset": 6.301,
+      "word_end": 7.56,
+      "y": 0.72,
+      "end": 7.381,
+      "start": 6.301
+    },
+    {
+      "text": "what is amazing",
+      "onset": 7.521,
+      "word_end": 8.4,
+      "y": 0.72,
+      "end": 8.221,
+      "start": 7.401
+    },
+    {
+      "text": "about Wikipedia.",
+      "onset": 8.361,
+      "word_end": 9.06,
+      "y": 0.72,
+      "end": 9.181,
+      "start": 8.241
+    },
+    {
+      "text": "I love so",
+      "onset": 9.321,
+      "word_end": 10.26,
+      "y": 0.72,
+      "end": 10.081,
+      "start": 9.201
+    },
+    {
+      "text": "much.",
+      "onset": 10.221,
+      "word_end": 10.68,
+      "y": 0.72,
+      "end": 10.681,
+      "start": 10.101
+    },
+    {
+      "text": "I've been a",
+      "onset": 10.821,
+      "word_end": 11.1,
+      "y": 0.72,
+      "end": 10.921,
+      "start": 10.701
+    },
+    {
+      "text": "huge team, you",
+      "onset": 11.061,
+      "word_end": 11.7,
+      "y": 0.72,
+      "end": 11.521,
+      "start": 10.941
+    },
+    {
+      "text": "know, I get",
+      "onset": 11.661,
+      "word_end": 12.86,
+      "y": 0.72,
+      "end": 12.681,
+      "start": 11.541
+    },
+    {
+      "text": "a lot of",
+      "onset": 12.821,
+      "word_end": 13.6,
+      "y": 0.72,
+      "end": 13.421,
+      "start": 12.701
+    },
+    {
+      "text": "information about Wikipedia",
+      "onset": 13.561,
+      "word_end": 15.06,
+      "y": 0.72,
+      "end": 14.881,
+      "start": 13.441
+    },
+    {
+      "text": "as it's been",
+      "onset": 15.021,
+      "word_end": 16.54,
+      "y": 0.72,
+      "end": 16.361,
+      "start": 14.901
+    },
+    {
+      "text": "amazing, I've been",
+      "onset": 16.500999999999998,
+      "word_end": 17.6,
+      "y": 0.72,
+      "end": 17.421,
+      "start": 16.381
+    },
+    {
+      "text": "able to achieve",
+      "onset": 17.561,
+      "word_end": 18.32,
+      "y": 0.72,
+      "end": 18.141,
+      "start": 17.441
+    },
+    {
+      "text": "a lot through",
+      "onset": 18.281,
+      "word_end": 19.62,
+      "y": 0.72,
+      "end": 19.441,
+      "start": 18.161
+    },
+    {
+      "text": "the knowledge that",
+      "onset": 19.581,
+      "word_end": 20.54,
+      "y": 0.72,
+      "end": 20.361,
+      "start": 19.461
+    },
+    {
+      "text": "I've gained through",
+      "onset": 20.500999999999998,
+      "word_end": 21.8,
+      "y": 0.72,
+      "end": 21.621,
+      "start": 20.381
+    },
+    {
+      "text": "Wikipedia.",
+      "onset": 21.761,
+      "word_end": 22.32,
+      "y": 0.72,
+      "end": 22.38,
+      "start": 21.641
+    },
+    {
+      "text": "And it's even",
+      "onset": 22.961,
+      "word_end": 23.52,
+      "y": 0.72,
+      "end": 23.021,
+      "start": 22.521
+    },
+    {
+      "text": "more exciting.",
+      "onset": 23.480999999999998,
+      "word_end": 24.3,
+      "y": 0.72,
+      "end": 24.05,
+      "start": 23.041
+    }
+  ],
+  "fingerprint": {
+    "schema_version": "0.1",
+    "cut_rate_per_s": 0.3667,
+    "mean_shot_s": 2.5,
+    "shot_std_s": 1.102,
+    "pause_target_s": 0.36,
+    "emphasis": {
+      "mean_offset_s": -0.143,
+      "aligned_share": 0.182
+    },
+    "caption": {
+      "onset_offset_ms": -39,
+      "mean_duration_s": 0.673,
+      "max_words": 3,
+      "anchor_y": 0.72,
+      "font": "Times New Roman",
+      "color": "pink"
+    },
+    "transitions": {
+      "hard": 0.2727,
+      "jump": 0.7273,
+      "dissolve": 0.0
+    },
+    "pacing_profile": [
+      0.6,
+      0.2,
+      0.4,
+      0.4,
+      0.2,
+      0.4
+    ]
+  }
+}

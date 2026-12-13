@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,Alignment,MarginL,MarginR,MarginV,Outline,Shadow
+Style: Default,Arial,21,&H00FFFFFF,&H00000000,&H00000000,1,5,40,40,0,3,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:01.24,Default,,0,0,0,,{\pos(427,374)}You've won a prize.
+Dialogue: 0,0:00:01.26,0:00:02.30,Default,,0,0,0,,{\pos(427,374)}You've won the Ignobel
+Dialogue: 0,0:00:02.32,0:00:03.32,Default,,0,0,0,,{\pos(427,374)}prize.
+Dialogue: 0,0:00:03.34,0:00:03.94,Default,,0,0,0,,{\pos(427,374)}I said, the Ignobel
+Dialogue: 0,0:00:03.96,0:00:04.86,Default,,0,0,0,,{\pos(427,374)}prize.
+Dialogue: 0,0:00:04.88,0:00:06.06,Default,,0,0,0,,{\pos(427,374)}Shouldn't these methods come
+Dialogue: 0,0:00:06.08,0:00:07.46,Default,,0,0,0,,{\pos(427,374)}from Stockholm?
+Dialogue: 0,0:00:07.48,0:00:08.38,Default,,0,0,0,,{\pos(427,374)}No.
+Dialogue: 0,0:00:08.40,0:00:09.46,Default,,0,0,0,,{\pos(427,374)}It came from Cambridge,
+Dialogue: 0,0:00:09.48,0:00:11.10,Default,,0,0,0,,{\pos(427,374)}Massachusetts.
+Dialogue: 0,0:00:11.12,0:00:12.22,Default,,0,0,0,,{\pos(427,374)}And the Ignobel prizes,
+Dialogue: 0,0:00:12.24,0:00:13.72,Default,,0,0,0,,{\pos(427,374)}they honor achievements that
+Dialogue: 0,0:00:13.74,0:00:14.78,Default,,0,0,0,,{\pos(427,374)}first make people laugh
+Dialogue: 0,0:00:14.80,0:00:15.70,Default,,0,0,0,,{\pos(427,374)}and then make them
+Dialogue: 0,0:00:15.72,0:00:16.16,Default,,0,0,0,,{\pos(427,374)}think.
+Dialogue: 0,0:00:16.34,0:00:17.46,Default,,0,0,0,,{\pos(427,374)}And the goal is
+Dialogue: 0,0:00:17.48,0:00:18.98,Default,,0,0,0,,{\pos(427,374)}to make more people
+Dialogue: 0,0:00:19.00,0:00:20.22,Default,,0,0,0,,{\pos(427,374)}interested in science.
+Dialogue: 0,0:00:20.40,0:00:21.74,Default,,0,0,0,,{\pos(427,374)}So I said, yes,
+Dialogue: 0,0:00:21.76,0:00:22.42,Default,,0,0,0,,{\pos(427,374)}that's a nice prize.
+Dialogue: 0,0:00:22.44,0:00:22.50,Default,,0,0,0,,{\pos(427,374)}You've won the Ignobel

@@ -1,0 +1,274 @@
+{
+  "video": "data/raw/clip08.mp4",
+  "segments": [
+    {
+      "src_in": 0.0,
+      "src_out": 0.704,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.0
+    },
+    {
+      "src_in": 0.704,
+      "src_out": 1.301,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.704
+    },
+    {
+      "src_in": 1.301,
+      "src_out": 6.892,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 1.301
+    },
+    {
+      "src_in": 6.892,
+      "src_out": 13.583,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 6.892
+    },
+    {
+      "src_in": 13.583,
+      "src_out": 15.122,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 13.583
+    },
+    {
+      "src_in": 15.122,
+      "src_out": 15.94,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 15.122
+    },
+    {
+      "src_in": 16.66,
+      "src_out": 18.124,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 15.94
+    },
+    {
+      "src_in": 18.124,
+      "src_out": 20.171,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 17.404
+    },
+    {
+      "src_in": 20.171,
+      "src_out": 22.602,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 19.451
+    },
+    {
+      "src_in": 22.602,
+      "src_out": 25.0333,
+      "zoom": 1.0,
+      "transition_after": null,
+      "dissolve_s": 0.0,
+      "out_start": 21.882
+    }
+  ],
+  "transitions_used": {
+    "hard": 1.0,
+    "jump": 0.0,
+    "dissolve": 0.0
+  },
+  "captions": [
+    {
+      "text": "because people, when they",
+      "onset": 0.84,
+      "word_end": 2.72,
+      "y": 0.78,
+      "end": 2.7,
+      "start": 0.84
+    },
+    {
+      "text": "attend Wikipedia editor thoughts,",
+      "onset": 2.72,
+      "word_end": 4.86,
+      "y": 0.78,
+      "end": 4.86,
+      "start": 2.72
+    },
+    {
+      "text": "they're very",
+      "onset": 5.36,
+      "word_end": 5.9,
+      "y": 0.78,
+      "end": 6.62,
+      "start": 5.36
+    },
+    {
+      "text": "enthusiastically writing.",
+      "onset": 6.64,
+      "word_end": 7.56,
+      "y": 0.78,
+      "end": 7.82,
+      "start": 6.64
+    },
+    {
+      "text": "It's lots of fun.",
+      "onset": 7.84,
+      "word_end": 8.68,
+      "y": 0.78,
+      "end": 9.5,
+      "start": 7.84
+    },
+    {
+      "text": "You can be very",
+      "onset": 9.52,
+      "word_end": 10.12,
+      "y": 0.78,
+      "end": 10.1,
+      "start": 9.52
+    },
+    {
+      "text": "creative,",
+      "onset": 10.12,
+      "word_end": 10.74,
+      "y": 0.78,
+      "end": 11.52,
+      "start": 10.12
+    },
+    {
+      "text": "you do lots of",
+      "onset": 11.54,
+      "word_end": 12.22,
+      "y": 0.78,
+      "end": 12.2,
+      "start": 11.54
+    },
+    {
+      "text": "research,",
+      "onset": 12.22,
+      "word_end": 12.68,
+      "y": 0.78,
+      "end": 13.18,
+      "start": 12.22
+    },
+    {
+      "text": "you get a good",
+      "onset": 13.2,
+      "word_end": 13.76,
+      "y": 0.78,
+      "end": 13.74,
+      "start": 13.2
+    },
+    {
+      "text": "result, a good Wikipedia",
+      "onset": 13.76,
+      "word_end": 15.24,
+      "y": 0.78,
+      "end": 15.22,
+      "start": 13.76
+    },
+    {
+      "text": "article.",
+      "onset": 15.24,
+      "word_end": 15.76,
+      "y": 0.78,
+      "end": 16.1,
+      "start": 15.24
+    },
+    {
+      "text": "But then people come",
+      "onset": 16.84,
+      "word_end": 18.04,
+      "y": 0.78,
+      "end": 17.3,
+      "start": 16.12
+    },
+    {
+      "text": "home, they go to",
+      "onset": 18.04,
+      "word_end": 19.24,
+      "y": 0.78,
+      "end": 18.5,
+      "start": 17.32
+    },
+    {
+      "text": "their families, to their",
+      "onset": 19.24,
+      "word_end": 20.28,
+      "y": 0.78,
+      "end": 19.54,
+      "start": 18.52
+    },
+    {
+      "text": "work, to their life,",
+      "onset": 20.28,
+      "word_end": 21.08,
+      "y": 0.78,
+      "end": 20.68,
+      "start": 19.56
+    },
+    {
+      "text": "to their normal school",
+      "onset": 21.42,
+      "word_end": 22.22,
+      "y": 0.78,
+      "end": 21.48,
+      "start": 20.7
+    },
+    {
+      "text": "life,",
+      "onset": 22.22,
+      "word_end": 22.74,
+      "y": 0.78,
+      "end": 22.62,
+      "start": 21.5
+    },
+    {
+      "text": "and that's so different.",
+      "onset": 23.36,
+      "word_end": 24.94,
+      "y": 0.78,
+      "end": 24.313,
+      "start": 22.64
+    }
+  ],
+  "fingerprint": {
+    "schema_version": "0.1",
+    "cut_rate_per_s": 0.3667,
+    "mean_shot_s": 2.5,
+    "shot_std_s": 1.102,
+    "pause_target_s": 0.36,
+    "emphasis": {
+      "mean_offset_s": -0.143,
+      "aligned_share": 0.182
+    },
+    "caption": {
+      "onset_offset_ms": 0,
+      "mean_duration_s": 1.2,
+      "max_words": 4,
+      "anchor_y": 0.78
+    },
+    "transitions": {
+      "hard": 1.0,
+      "jump": 0.0,
+      "dissolve": 0.0
+    },
+    "pacing_profile": [
+      0.6,
+      0.2,
+      0.4,
+      0.4,
+      0.2,
+      0.4
+    ]
+  }
+}

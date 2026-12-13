@@ -1,0 +1,322 @@
+{
+  "video": "data/raw/clip08.mp4",
+  "segments": [
+    {
+      "src_in": 0.0,
+      "src_out": 1.92,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.0
+    },
+    {
+      "src_in": 1.92,
+      "src_out": 5.01,
+      "zoom": 1.0,
+      "transition_after": "jump",
+      "dissolve_s": 0.0,
+      "out_start": 1.92
+    },
+    {
+      "src_in": 5.01,
+      "src_out": 6.26,
+      "zoom": 1.12,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 5.01
+    },
+    {
+      "src_in": 6.28,
+      "src_out": 9.04,
+      "zoom": 1.12,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 6.26
+    },
+    {
+      "src_in": 9.16,
+      "src_out": 11.1,
+      "zoom": 1.12,
+      "transition_after": "jump",
+      "dissolve_s": 0.0,
+      "out_start": 9.02
+    },
+    {
+      "src_in": 11.18,
+      "src_out": 12.83,
+      "zoom": 1.0,
+      "transition_after": "dissolve",
+      "dissolve_s": 0.28,
+      "out_start": 10.96
+    },
+    {
+      "src_in": 12.83,
+      "src_out": 14.36,
+      "zoom": 1.0,
+      "transition_after": "jump",
+      "dissolve_s": 0.0,
+      "out_start": 12.33
+    },
+    {
+      "src_in": 14.36,
+      "src_out": 16.12,
+      "zoom": 1.12,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 13.86
+    },
+    {
+      "src_in": 16.48,
+      "src_out": 18.64,
+      "zoom": 1.12,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 15.62
+    },
+    {
+      "src_in": 18.64,
+      "src_out": 21.25,
+      "zoom": 1.12,
+      "transition_after": "jump",
+      "dissolve_s": 0.0,
+      "out_start": 17.78
+    },
+    {
+      "src_in": 21.25,
+      "src_out": 22.89,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 20.39
+    },
+    {
+      "src_in": 22.89,
+      "src_out": 25.0333,
+      "zoom": 1.0,
+      "transition_after": null,
+      "dissolve_s": 0.0,
+      "out_start": 22.03
+    }
+  ],
+  "transitions_used": {
+    "hard": 0.5455,
+    "jump": 0.3636,
+    "dissolve": 0.0909
+  },
+  "captions": [
+    {
+      "text": "because people, when",
+      "onset": 0.84,
+      "word_end": 2.54,
+      "y": 0.78,
+      "end": 2.52,
+      "start": 0.84
+    },
+    {
+      "text": "they attend Wikipedia",
+      "onset": 2.54,
+      "word_end": 3.82,
+      "y": 0.78,
+      "end": 3.8,
+      "start": 2.54
+    },
+    {
+      "text": "editor thoughts, they're",
+      "onset": 3.82,
+      "word_end": 5.66,
+      "y": 0.78,
+      "end": 5.64,
+      "start": 3.82
+    },
+    {
+      "text": "very",
+      "onset": 5.66,
+      "word_end": 5.9,
+      "y": 0.78,
+      "end": 6.6,
+      "start": 5.66
+    },
+    {
+      "text": "enthusiastically writing.",
+      "onset": 6.64,
+      "word_end": 7.56,
+      "y": 0.78,
+      "end": 7.8,
+      "start": 6.62
+    },
+    {
+      "text": "It's lots of",
+      "onset": 7.84,
+      "word_end": 8.42,
+      "y": 0.78,
+      "end": 8.38,
+      "start": 7.82
+    },
+    {
+      "text": "fun.",
+      "onset": 8.42,
+      "word_end": 8.68,
+      "y": 0.78,
+      "end": 9.36,
+      "start": 8.4
+    },
+    {
+      "text": "You can be",
+      "onset": 9.52,
+      "word_end": 9.88,
+      "y": 0.78,
+      "end": 9.72,
+      "start": 9.38
+    },
+    {
+      "text": "very creative,",
+      "onset": 9.88,
+      "word_end": 10.74,
+      "y": 0.78,
+      "end": 11.3,
+      "start": 9.74
+    },
+    {
+      "text": "you do lots",
+      "onset": 11.54,
+      "word_end": 12.04,
+      "y": 0.78,
+      "end": 11.8,
+      "start": 11.32
+    },
+    {
+      "text": "of research,",
+      "onset": 12.04,
+      "word_end": 12.68,
+      "y": 0.78,
+      "end": 12.68,
+      "start": 11.82
+    },
+    {
+      "text": "you get a",
+      "onset": 13.2,
+      "word_end": 13.56,
+      "y": 0.78,
+      "end": 13.04,
+      "start": 12.7
+    },
+    {
+      "text": "good result, a",
+      "onset": 13.56,
+      "word_end": 14.62,
+      "y": 0.78,
+      "end": 14.1,
+      "start": 13.06
+    },
+    {
+      "text": "good Wikipedia article.",
+      "onset": 14.62,
+      "word_end": 15.76,
+      "y": 0.78,
+      "end": 15.75,
+      "start": 14.12
+    },
+    {
+      "text": "But then people",
+      "onset": 16.84,
+      "word_end": 17.8,
+      "y": 0.78,
+      "end": 16.92,
+      "start": 15.98
+    },
+    {
+      "text": "come home, they",
+      "onset": 17.8,
+      "word_end": 18.94,
+      "y": 0.78,
+      "end": 18.06,
+      "start": 16.94
+    },
+    {
+      "text": "go to their",
+      "onset": 18.94,
+      "word_end": 19.4,
+      "y": 0.78,
+      "end": 18.52,
+      "start": 18.08
+    },
+    {
+      "text": "families, to their",
+      "onset": 19.4,
+      "word_end": 20.28,
+      "y": 0.78,
+      "end": 19.4,
+      "start": 18.54
+    },
+    {
+      "text": "work, to their",
+      "onset": 20.28,
+      "word_end": 20.84,
+      "y": 0.78,
+      "end": 19.96,
+      "start": 19.42
+    },
+    {
+      "text": "life, to their",
+      "onset": 20.84,
+      "word_end": 21.66,
+      "y": 0.78,
+      "end": 20.78,
+      "start": 19.98
+    },
+    {
+      "text": "normal school life,",
+      "onset": 21.66,
+      "word_end": 22.74,
+      "y": 0.78,
+      "end": 22.48,
+      "start": 20.8
+    },
+    {
+      "text": "and that's so",
+      "onset": 23.36,
+      "word_end": 24.76,
+      "y": 0.78,
+      "end": 23.88,
+      "start": 22.5
+    },
+    {
+      "text": "different.",
+      "onset": 24.76,
+      "word_end": 24.94,
+      "y": 0.78,
+      "end": 24.173,
+      "start": 23.9
+    }
+  ],
+  "fingerprint": {
+    "schema_version": "0.1",
+    "cut_rate_per_s": 0.2667,
+    "mean_shot_s": 3.333,
+    "shot_std_s": 0.743,
+    "pause_target_s": 0.72,
+    "emphasis": {
+      "mean_offset_s": 0.187,
+      "aligned_share": 0.0
+    },
+    "caption": {
+      "onset_offset_ms": 0,
+      "mean_duration_s": 1.327,
+      "max_words": 3,
+      "anchor_y": 0.78
+    },
+    "transitions": {
+      "hard": 0.5,
+      "jump": 0.375,
+      "dissolve": 0.125
+    },
+    "pacing_profile": [
+      0.2,
+      0.4,
+      0.2,
+      0.4,
+      0.2,
+      0.2
+    ]
+  }
+}

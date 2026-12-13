@@ -1,0 +1,8 @@
+numpy
+scipy
+librosa
+opencv-python-headless
+scenedetect
+faster-whisper
+pillow
+anthropic        # only for the text-prompt branch; swap for any LLM client

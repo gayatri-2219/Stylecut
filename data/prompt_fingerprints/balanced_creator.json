@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1",
+  "cut_rate_per_s": 0.3333,
+  "mean_shot_s": 3.3,
+  "shot_std_s": 0.866,
+  "pause_target_s": 0.33,
+  "emphasis": {
+    "mean_offset_s": -0.111,
+    "aligned_share": 0.111
+  },
+  "caption": {
+    "onset_offset_ms": -45,
+    "mean_duration_s": 0.722,
+    "max_words": 3,
+    "anchor_y": 0.75
+  },
+  "transitions": {
+    "hard": 0.4444,
+    "jump": 0.5556,
+    "dissolve": 0.0
+  },
+  "pacing_profile": [
+    0.3,
+    0.1,
+    0.2,
+    0.2,
+    0.1,
+    0.2
+  ]
+}

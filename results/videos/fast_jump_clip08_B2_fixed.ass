@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,Alignment,MarginL,MarginR,MarginV,Outline,Shadow
+Style: Default,Arial,21,&H00FFFFFF,&H00000000,&H00000000,1,5,40,40,0,3,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.84,0:00:02.70,Default,,0,0,0,,{\pos(427,374)}because people, when they
+Dialogue: 0,0:00:02.72,0:00:04.86,Default,,0,0,0,,{\pos(427,374)}attend Wikipedia editor thoughts,
+Dialogue: 0,0:00:05.22,0:00:06.48,Default,,0,0,0,,{\pos(427,374)}they're very
+Dialogue: 0,0:00:06.50,0:00:07.68,Default,,0,0,0,,{\pos(427,374)}enthusiastically writing.
+Dialogue: 0,0:00:07.70,0:00:09.36,Default,,0,0,0,,{\pos(427,374)}It's lots of fun.
+Dialogue: 0,0:00:09.38,0:00:09.96,Default,,0,0,0,,{\pos(427,374)}You can be very
+Dialogue: 0,0:00:09.98,0:00:11.38,Default,,0,0,0,,{\pos(427,374)}creative,
+Dialogue: 0,0:00:11.40,0:00:12.06,Default,,0,0,0,,{\pos(427,374)}you do lots of
+Dialogue: 0,0:00:12.08,0:00:13.04,Default,,0,0,0,,{\pos(427,374)}research,
+Dialogue: 0,0:00:13.06,0:00:13.60,Default,,0,0,0,,{\pos(427,374)}you get a good
+Dialogue: 0,0:00:13.62,0:00:15.08,Default,,0,0,0,,{\pos(427,374)}result, a good Wikipedia
+Dialogue: 0,0:00:15.10,0:00:16.68,Default,,0,0,0,,{\pos(427,374)}article.
+Dialogue: 0,0:00:16.70,0:00:17.88,Default,,0,0,0,,{\pos(427,374)}But then people come
+Dialogue: 0,0:00:17.90,0:00:19.08,Default,,0,0,0,,{\pos(427,374)}home, they go to
+Dialogue: 0,0:00:19.10,0:00:20.12,Default,,0,0,0,,{\pos(427,374)}their families, to their
+Dialogue: 0,0:00:20.14,0:00:21.26,Default,,0,0,0,,{\pos(427,374)}work, to their life,
+Dialogue: 0,0:00:21.28,0:00:22.06,Default,,0,0,0,,{\pos(427,374)}to their normal school
+Dialogue: 0,0:00:22.08,0:00:23.20,Default,,0,0,0,,{\pos(427,374)}life,
+Dialogue: 0,0:00:23.22,0:00:24.89,Default,,0,0,0,,{\pos(427,374)}and that's so different.

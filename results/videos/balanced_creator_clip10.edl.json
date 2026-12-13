@@ -1,0 +1,194 @@
+{
+  "video": "data/raw/clip10.mp4",
+  "segments": [
+    {
+      "src_in": 0.0,
+      "src_out": 1.79,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.0
+    },
+    {
+      "src_in": 1.79,
+      "src_out": 12.4,
+      "zoom": 1.0,
+      "transition_after": "jump",
+      "dissolve_s": 0.0,
+      "out_start": 1.79
+    },
+    {
+      "src_in": 12.4,
+      "src_out": 18.43,
+      "zoom": 1.12,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 12.4
+    },
+    {
+      "src_in": 18.43,
+      "src_out": 25.0333,
+      "zoom": 1.12,
+      "transition_after": null,
+      "dissolve_s": 0.0,
+      "out_start": 18.43
+    }
+  ],
+  "transitions_used": {
+    "hard": 0.6667,
+    "jump": 0.3333,
+    "dissolve": 0.0
+  },
+  "captions": [
+    {
+      "text": "like children, information",
+      "onset": 0.0,
+      "word_end": 2.6,
+      "y": 0.78,
+      "end": 2.58,
+      "start": 0.0
+    },
+    {
+      "text": "about you or",
+      "onset": 2.6,
+      "word_end": 3.6,
+      "y": 0.78,
+      "end": 3.58,
+      "start": 2.6
+    },
+    {
+      "text": "start information like",
+      "onset": 3.6,
+      "word_end": 5.6,
+      "y": 0.78,
+      "end": 5.58,
+      "start": 3.6
+    },
+    {
+      "text": "your home address",
+      "onset": 5.6,
+      "word_end": 7.76,
+      "y": 0.78,
+      "end": 7.74,
+      "start": 5.6
+    },
+    {
+      "text": "and your ID",
+      "onset": 7.76,
+      "word_end": 11.88,
+      "y": 0.78,
+      "end": 11.86,
+      "start": 7.76
+    },
+    {
+      "text": "number.",
+      "onset": 11.88,
+      "word_end": 12.3,
+      "y": 0.78,
+      "end": 12.48,
+      "start": 11.88
+    },
+    {
+      "text": "Any of that",
+      "onset": 12.5,
+      "word_end": 12.94,
+      "y": 0.78,
+      "end": 12.92,
+      "start": 12.5
+    },
+    {
+      "text": "information has been",
+      "onset": 12.94,
+      "word_end": 14.58,
+      "y": 0.78,
+      "end": 14.56,
+      "start": 12.94
+    },
+    {
+      "text": "specially categorized and",
+      "onset": 14.58,
+      "word_end": 16.24,
+      "y": 0.78,
+      "end": 16.22,
+      "start": 14.58
+    },
+    {
+      "text": "companies have to",
+      "onset": 16.24,
+      "word_end": 17.48,
+      "y": 0.78,
+      "end": 17.46,
+      "start": 16.24
+    },
+    {
+      "text": "meet a certain,",
+      "onset": 17.48,
+      "word_end": 17.98,
+      "y": 0.78,
+      "end": 18.56,
+      "start": 17.48
+    },
+    {
+      "text": "they have to",
+      "onset": 18.58,
+      "word_end": 19.04,
+      "y": 0.78,
+      "end": 19.02,
+      "start": 18.58
+    },
+    {
+      "text": "justify according to",
+      "onset": 19.04,
+      "word_end": 22.68,
+      "y": 0.78,
+      "end": 22.66,
+      "start": 19.04
+    },
+    {
+      "text": "a certain list",
+      "onset": 22.68,
+      "word_end": 23.52,
+      "y": 0.78,
+      "end": 23.5,
+      "start": 22.68
+    },
+    {
+      "text": "of questions.",
+      "onset": 23.52,
+      "word_end": 24.18,
+      "y": 0.78,
+      "end": 25.033,
+      "start": 23.52
+    }
+  ],
+  "fingerprint": {
+    "schema_version": "0.1",
+    "cut_rate_per_s": 0.2667,
+    "mean_shot_s": 3.333,
+    "shot_std_s": 0.743,
+    "pause_target_s": 0.72,
+    "emphasis": {
+      "mean_offset_s": 0.187,
+      "aligned_share": 0.0
+    },
+    "caption": {
+      "onset_offset_ms": 0,
+      "mean_duration_s": 1.327,
+      "max_words": 3,
+      "anchor_y": 0.78
+    },
+    "transitions": {
+      "hard": 0.5,
+      "jump": 0.375,
+      "dissolve": 0.125
+    },
+    "pacing_profile": [
+      0.2,
+      0.4,
+      0.2,
+      0.4,
+      0.2,
+      0.2
+    ]
+  }
+}

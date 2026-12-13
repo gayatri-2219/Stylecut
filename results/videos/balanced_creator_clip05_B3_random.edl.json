@@ -1,0 +1,322 @@
+{
+  "video": "data/raw/clip05.mp4",
+  "segments": [
+    {
+      "src_in": 0.0,
+      "src_out": 0.703,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.0
+    },
+    {
+      "src_in": 0.703,
+      "src_out": 1.3,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.703
+    },
+    {
+      "src_in": 1.3,
+      "src_out": 6.883,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 1.3
+    },
+    {
+      "src_in": 6.883,
+      "src_out": 15.102,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 6.883
+    },
+    {
+      "src_in": 15.102,
+      "src_out": 15.842,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 15.102
+    },
+    {
+      "src_in": 15.842,
+      "src_out": 20.144,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 15.842
+    },
+    {
+      "src_in": 20.144,
+      "src_out": 22.571,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 20.144
+    },
+    {
+      "src_in": 22.571,
+      "src_out": 25.0,
+      "zoom": 1.0,
+      "transition_after": null,
+      "dissolve_s": 0.0,
+      "out_start": 22.571
+    }
+  ],
+  "transitions_used": {
+    "hard": 1.0,
+    "jump": 0.0,
+    "dissolve": 0.0
+  },
+  "captions": [
+    {
+      "text": "quite good at that",
+      "onset": 0.0,
+      "word_end": 1.04,
+      "y": 0.78,
+      "end": 1.02,
+      "start": 0.0
+    },
+    {
+      "text": "because you've taken a",
+      "onset": 1.04,
+      "word_end": 2.86,
+      "y": 0.78,
+      "end": 2.84,
+      "start": 1.04
+    },
+    {
+      "text": "train you know how",
+      "onset": 2.86,
+      "word_end": 3.5,
+      "y": 0.78,
+      "end": 3.48,
+      "start": 2.86
+    },
+    {
+      "text": "often you see wind",
+      "onset": 3.5,
+      "word_end": 4.58,
+      "y": 0.78,
+      "end": 4.56,
+      "start": 3.5
+    },
+    {
+      "text": "term as you don't",
+      "onset": 4.58,
+      "word_end": 5.14,
+      "y": 0.78,
+      "end": 5.12,
+      "start": 4.58
+    },
+    {
+      "text": "have big the UK's.",
+      "onset": 5.14,
+      "word_end": 5.98,
+      "y": 0.78,
+      "end": 6.5,
+      "start": 5.14
+    },
+    {
+      "text": "But the first question",
+      "onset": 6.52,
+      "word_end": 7.26,
+      "y": 0.78,
+      "end": 7.24,
+      "start": 6.52
+    },
+    {
+      "text": "the one that really",
+      "onset": 7.26,
+      "word_end": 7.92,
+      "y": 0.78,
+      "end": 7.9,
+      "start": 7.26
+    },
+    {
+      "text": "seems to trick people",
+      "onset": 7.92,
+      "word_end": 8.86,
+      "y": 0.78,
+      "end": 8.84,
+      "start": 7.92
+    },
+    {
+      "text": "up may not with",
+      "onset": 8.86,
+      "word_end": 9.44,
+      "y": 0.78,
+      "end": 9.42,
+      "start": 8.86
+    },
+    {
+      "text": "this audience but one",
+      "onset": 9.44,
+      "word_end": 10.54,
+      "y": 0.78,
+      "end": 10.52,
+      "start": 9.44
+    },
+    {
+      "text": "that really seems to",
+      "onset": 10.54,
+      "word_end": 11.08,
+      "y": 0.78,
+      "end": 11.06,
+      "start": 10.54
+    },
+    {
+      "text": "tricking up is in",
+      "onset": 11.08,
+      "word_end": 11.72,
+      "y": 0.78,
+      "end": 11.7,
+      "start": 11.08
+    },
+    {
+      "text": "the first season of",
+      "onset": 11.72,
+      "word_end": 12.74,
+      "y": 0.78,
+      "end": 12.72,
+      "start": 11.72
+    },
+    {
+      "text": "Red Dwarf.",
+      "onset": 12.74,
+      "word_end": 13.56,
+      "y": 0.78,
+      "end": 13.9,
+      "start": 12.74
+    },
+    {
+      "text": "How many times does",
+      "onset": 13.92,
+      "word_end": 15.5,
+      "y": 0.78,
+      "end": 15.48,
+      "start": 13.92
+    },
+    {
+      "text": "anyone use the word",
+      "onset": 15.5,
+      "word_end": 16.4,
+      "y": 0.78,
+      "end": 16.38,
+      "start": 15.5
+    },
+    {
+      "text": "smag?",
+      "onset": 16.4,
+      "word_end": 17.02,
+      "y": 0.78,
+      "end": 17.42,
+      "start": 16.4
+    },
+    {
+      "text": "Really?",
+      "onset": 17.44,
+      "word_end": 17.84,
+      "y": 0.78,
+      "end": 18.04,
+      "start": 17.44
+    },
+    {
+      "text": "Yeah and I've asked",
+      "onset": 18.06,
+      "word_end": 19.8,
+      "y": 0.78,
+      "end": 19.78,
+      "start": 18.06
+    },
+    {
+      "text": "that to a group",
+      "onset": 19.8,
+      "word_end": 20.24,
+      "y": 0.78,
+      "end": 20.22,
+      "start": 19.8
+    },
+    {
+      "text": "of sci -fi gigs,",
+      "onset": 20.24,
+      "word_end": 21.18,
+      "y": 0.78,
+      "end": 21.36,
+      "start": 20.24
+    },
+    {
+      "text": "small group they got",
+      "onset": 21.38,
+      "word_end": 22.24,
+      "y": 0.78,
+      "end": 22.22,
+      "start": 21.38
+    },
+    {
+      "text": "it on the nose",
+      "onset": 22.24,
+      "word_end": 22.86,
+      "y": 0.78,
+      "end": 22.84,
+      "start": 22.24
+    },
+    {
+      "text": "within point two of",
+      "onset": 22.86,
+      "word_end": 23.72,
+      "y": 0.78,
+      "end": 23.7,
+      "start": 22.86
+    },
+    {
+      "text": "a smag.",
+      "onset": 23.72,
+      "word_end": 24.06,
+      "y": 0.78,
+      "end": 24.48,
+      "start": 23.72
+    },
+    {
+      "text": "That's...",
+      "onset": 24.5,
+      "word_end": 24.88,
+      "y": 0.78,
+      "end": 25.0,
+      "start": 24.5
+    }
+  ],
+  "fingerprint": {
+    "schema_version": "0.1",
+    "cut_rate_per_s": 0.2667,
+    "mean_shot_s": 3.333,
+    "shot_std_s": 0.743,
+    "pause_target_s": 0.72,
+    "emphasis": {
+      "mean_offset_s": 0.187,
+      "aligned_share": 0.0
+    },
+    "caption": {
+      "onset_offset_ms": 0,
+      "mean_duration_s": 1.2,
+      "max_words": 4,
+      "anchor_y": 0.78
+    },
+    "transitions": {
+      "hard": 1.0,
+      "jump": 0.0,
+      "dissolve": 0.0
+    },
+    "pacing_profile": [
+      0.2,
+      0.4,
+      0.2,
+      0.4,
+      0.2,
+      0.2
+    ]
+  }
+}

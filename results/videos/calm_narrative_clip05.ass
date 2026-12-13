@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,Alignment,MarginL,MarginR,MarginV,Outline,Shadow
+Style: Default,Arial,21,&H00FFFFFF,&H00000000,&H00000000,1,5,40,40,0,3,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.03,0:00:01.67,Default,,0,0,0,,{\pos(427,403)}quite good at that because
+Dialogue: 0,0:00:01.69,0:00:03.25,Default,,0,0,0,,{\pos(427,403)}you've taken a train you
+Dialogue: 0,0:00:03.27,0:00:04.15,Default,,0,0,0,,{\pos(427,403)}know how often you see
+Dialogue: 0,0:00:04.17,0:00:05.15,Default,,0,0,0,,{\pos(427,403)}wind term as you don't
+Dialogue: 0,0:00:05.17,0:00:06.43,Default,,0,0,0,,{\pos(427,403)}have big the UK's.
+Dialogue: 0,0:00:06.45,0:00:07.27,Default,,0,0,0,,{\pos(427,403)}But the first question the
+Dialogue: 0,0:00:07.29,0:00:08.43,Default,,0,0,0,,{\pos(427,403)}one that really seems to
+Dialogue: 0,0:00:08.45,0:00:09.23,Default,,0,0,0,,{\pos(427,403)}trick people up may not
+Dialogue: 0,0:00:09.25,0:00:10.45,Default,,0,0,0,,{\pos(427,403)}with this audience but one
+Dialogue: 0,0:00:10.47,0:00:11.15,Default,,0,0,0,,{\pos(427,403)}that really seems to tricking
+Dialogue: 0,0:00:11.17,0:00:11.99,Default,,0,0,0,,{\pos(427,403)}up is in the first
+Dialogue: 0,0:00:12.01,0:00:13.55,Default,,0,0,0,,{\pos(427,403)}season of Red Dwarf.
+Dialogue: 0,0:00:13.57,0:00:15.35,Default,,0,0,0,,{\pos(427,403)}How many times does anyone
+Dialogue: 0,0:00:15.37,0:00:17.07,Default,,0,0,0,,{\pos(427,403)}use the word smag?
+Dialogue: 0,0:00:17.09,0:00:17.69,Default,,0,0,0,,{\pos(427,403)}Really?
+Dialogue: 0,0:00:17.71,0:00:19.55,Default,,0,0,0,,{\pos(427,403)}Yeah and I've asked that
+Dialogue: 0,0:00:19.57,0:00:20.27,Default,,0,0,0,,{\pos(427,403)}to a group of sci
+Dialogue: 0,0:00:20.29,0:00:21.43,Default,,0,0,0,,{\pos(427,403)}-fi gigs, small group they
+Dialogue: 0,0:00:21.45,0:00:22.21,Default,,0,0,0,,{\pos(427,403)}got it on the nose
+Dialogue: 0,0:00:22.23,0:00:23.15,Default,,0,0,0,,{\pos(427,403)}within point two of a
+Dialogue: 0,0:00:23.17,0:00:23.85,Default,,0,0,0,,{\pos(427,403)}smag.
+Dialogue: 0,0:00:23.87,0:00:24.34,Default,,0,0,0,,{\pos(427,403)}That's...

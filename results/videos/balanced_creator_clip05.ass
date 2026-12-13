@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,Alignment,MarginL,MarginR,MarginV,Outline,Shadow
+Style: Default,Arial,21,&H00FFFFFF,&H00000000,&H00000000,1,5,40,40,0,3,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:00.78,Default,,0,0,0,,{\pos(427,374)}quite good at
+Dialogue: 0,0:00:00.80,0:00:02.34,Default,,0,0,0,,{\pos(427,374)}that because you've
+Dialogue: 0,0:00:02.36,0:00:03.02,Default,,0,0,0,,{\pos(427,374)}taken a train
+Dialogue: 0,0:00:03.04,0:00:03.48,Default,,0,0,0,,{\pos(427,374)}you know how
+Dialogue: 0,0:00:03.50,0:00:04.12,Default,,0,0,0,,{\pos(427,374)}often you see
+Dialogue: 0,0:00:04.14,0:00:04.94,Default,,0,0,0,,{\pos(427,374)}wind term as
+Dialogue: 0,0:00:04.96,0:00:05.22,Default,,0,0,0,,{\pos(427,374)}you don't have
+Dialogue: 0,0:00:05.24,0:00:06.50,Default,,0,0,0,,{\pos(427,374)}big the UK's.
+Dialogue: 0,0:00:06.52,0:00:06.84,Default,,0,0,0,,{\pos(427,374)}But the first
+Dialogue: 0,0:00:06.86,0:00:07.46,Default,,0,0,0,,{\pos(427,374)}question the one
+Dialogue: 0,0:00:07.48,0:00:08.32,Default,,0,0,0,,{\pos(427,374)}that really seems
+Dialogue: 0,0:00:08.34,0:00:08.84,Default,,0,0,0,,{\pos(427,374)}to trick people
+Dialogue: 0,0:00:08.86,0:00:09.30,Default,,0,0,0,,{\pos(427,374)}up may not
+Dialogue: 0,0:00:09.32,0:00:09.90,Default,,0,0,0,,{\pos(427,374)}with this audience
+Dialogue: 0,0:00:09.92,0:00:10.62,Default,,0,0,0,,{\pos(427,374)}but one that
+Dialogue: 0,0:00:10.64,0:00:11.06,Default,,0,0,0,,{\pos(427,374)}really seems to
+Dialogue: 0,0:00:11.08,0:00:11.48,Default,,0,0,0,,{\pos(427,374)}tricking up is
+Dialogue: 0,0:00:11.50,0:00:12.06,Default,,0,0,0,,{\pos(427,374)}in the first
+Dialogue: 0,0:00:12.08,0:00:12.92,Default,,0,0,0,,{\pos(427,374)}season of Red
+Dialogue: 0,0:00:12.94,0:00:13.90,Default,,0,0,0,,{\pos(427,374)}Dwarf.
+Dialogue: 0,0:00:13.92,0:00:14.94,Default,,0,0,0,,{\pos(427,374)}How many times
+Dialogue: 0,0:00:14.96,0:00:15.98,Default,,0,0,0,,{\pos(427,374)}does anyone use
+Dialogue: 0,0:00:16.00,0:00:17.42,Default,,0,0,0,,{\pos(427,374)}the word smag?
+Dialogue: 0,0:00:17.44,0:00:17.77,Default,,0,0,0,,{\pos(427,374)}Really?
+Dialogue: 0,0:00:17.79,0:00:19.41,Default,,0,0,0,,{\pos(427,374)}Yeah and I've
+Dialogue: 0,0:00:19.43,0:00:19.75,Default,,0,0,0,,{\pos(427,374)}asked that to
+Dialogue: 0,0:00:19.77,0:00:20.15,Default,,0,0,0,,{\pos(427,374)}a group of
+Dialogue: 0,0:00:20.17,0:00:21.09,Default,,0,0,0,,{\pos(427,374)}sci -fi gigs,
+Dialogue: 0,0:00:21.11,0:00:21.79,Default,,0,0,0,,{\pos(427,374)}small group they
+Dialogue: 0,0:00:21.81,0:00:22.31,Default,,0,0,0,,{\pos(427,374)}got it on
+Dialogue: 0,0:00:22.33,0:00:22.75,Default,,0,0,0,,{\pos(427,374)}the nose within
+Dialogue: 0,0:00:22.77,0:00:23.43,Default,,0,0,0,,{\pos(427,374)}point two of
+Dialogue: 0,0:00:23.45,0:00:24.21,Default,,0,0,0,,{\pos(427,374)}a smag.
+Dialogue: 0,0:00:24.23,0:00:24.73,Default,,0,0,0,,{\pos(427,374)}That's...

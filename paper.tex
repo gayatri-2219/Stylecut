@@ -1,0 +1,240 @@
+\documentclass[conference,a4paper]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\newcommand{\todo}[1]{\textbf{\textcolor{red}{[#1]}}}
+\newcommand{\safefig}[2]{%
+  \IfFileExists{#2}%
+    {\includegraphics[width=#1]{#2}}%
+    {\fbox{\parbox[c][1.5in][c]{#1}{\centering\footnotesize Figure placeholder}}}%
+}
+\begin{document}
+\title{StyleCut: Transferring a Creator's Editing Style to New Footage Using Reference Videos or Text Prompts}
+\author{%
+\begin{tabular}{ccc}
+\parbox[t]{0.30\textwidth}{\centering \textbf{Debasmita Datta}\\Symbiosis Skills and Professional University\\Pune, India\\debasmitadatta18@gmail.com} & \parbox[t]{0.30\textwidth}{\centering \textbf{Gayatri Sondekar}\\Symbiosis Skills and Professional University\\Pune, India\\gayatrisondekar19@gmail.com} & \parbox[t]{0.30\textwidth}{\centering \textbf{Sahil Jadhav}\\Symbiosis Skills and Professional University\\Pune, India\\jadhavsahil0777@gmail.com} \\[2ex]
+\multicolumn{3}{c}{\begin{tabular}{cc}\parbox[t]{0.30\textwidth}{\centering \textbf{Rohit Shinde}\\Symbiosis Skills and Professional University\\Pune, India\\rohit.sameer.shinde.05@gmail.com} & \parbox[t]{0.30\textwidth}{\centering \textbf{Kushal Choudhary}\\Symbiosis Skills and Professional University\\Pune, India\\kushalchoudhary2925@gmail.com}\end{tabular}}
+\end{tabular}%
+}
+\maketitle
+
+\begin{abstract}
+Short vertical videos on Instagram Reels, YouTube Shorts and TikTok have raised audience expectations, but beginners find it hard to copy the cut rhythm, speech-synchronised cuts and caption timing of experienced editors. Existing AI editors automate single steps such as captions or silence removal, and they do not give a reusable description of how one creator edits. We present StyleCut, a system that measures a creator's editing style and applies it to new footage. The style is stored as an Edit Fingerprint: a small, readable set of numbers covering cut rate, shot length, pacing, alignment of cuts with spoken emphasis, caption timing and transition choice. The fingerprint can be measured from a reference video, or generated from a short text description by a language model. A rule-based dynamic-programming selector then picks cut points that follow the fingerprint without cutting through speech, and the result is rendered automatically with FFmpeg and Python caption rendering. We implemented the pipeline end to end and evaluated both the reference-video and local-Ollama text-prompt branches with objective timing measures and a 5-participant (60-pair) blinded viewer study. A learned cut predictor is left for future work.
+\end{abstract}
+
+\begin{IEEEkeywords}
+AI-assisted video editing, editing style transfer, cut-point selection, speech-aligned editing, short-form video, natural language processing.
+\end{IEEEkeywords}
+
+\section{Introduction}
+Short videos are widely used for teaching, entertainment and business promotion, so how a clip is cut, paced and captioned matters even to people who are not professional editors. Experienced creators develop recognisable editing styles, and for film such styles have been studied and formalised \cite{b1}. A beginner who wants to copy a favourite creator usually has to study the reference clip frame by frame. This is slow, subjective and hard to repeat.
+
+Earlier research has covered cut and transition placement in interview video \cite{b2}, dialogue scenes built from film idioms \cite{b3}, editing driven by narration \cite{b4}, and B-roll suggestion from transcripts \cite{b5}. These tools help with separate tasks, but none gives one readable description of a creator's style that can be saved, edited and reused.
+
+Two problems are easily confused. Visual style transfer changes how individual frames look \cite{b6}. Temporal editing style transfer, which is our topic, is about \emph{when} cuts happen, how they relate to speech, how long shots last, and how captions are timed. Frey et al.\ \cite{b7} and Pardo et al.\ \cite{b8} study related ideas, but among the papers we reviewed, none combines cut rhythm, speech emphasis and caption behaviour in one reusable profile.
+
+Our question is: how can we capture one creator's editing style from a single reference video or a short description, and reuse it on unrelated footage without cutting speech in confusing ways? Our contributions are:
+\begin{enumerate}
+\item The \textbf{Edit Fingerprint}, a simple numeric description of editing style.
+\item A \textbf{two-input design}: a reference video or a text prompt, both mapped to the same fingerprint.
+\item A \textbf{rule-based cut selector} that uses audio, motion and the fingerprint, and never cuts inside a spoken word.
+\item \textbf{Caption timing and placement transfer}.
+\item A working \textbf{end-to-end pipeline} that produces an Edit Decision List (EDL) and a rendered video, evaluated with objective timing metrics and a blinded viewer study.
+\end{enumerate}
+
+\section{Related Work}
+\subsection{Video Editing Tools}
+Tools such as CapCut offer automatic captions, templates and one-click scene splitting \cite{b9}. Descript lets users edit video by editing its transcript \cite{b10}. These features work on a single task or a fixed preset. They do not describe how a particular creator combines cuts, pauses and captions over time.
+
+\subsection{Computational Editing and Style Transfer}
+The systems of \cite{b2,b3,b4,b5} use transcripts, film idioms or voice-over to guide edits, but each covers one sub-task. Pardo et al.\ \cite{b8} learn from film cuts whether two segments can be joined. Frey et al.\ \cite{b7} transfer editing style from a reference video to new material. AutoTransition \cite{b11} recommends transitions, and MovieCuts \cite{b12} and MovieNet \cite{b13} provide film-based datasets. StyleCut differs in three ways: it links cuts to spoken emphasis, it transfers caption behaviour, and it accepts a text description as an alternative to a reference video.
+
+\subsection{Speech, Shot and Motion Analysis}
+Whisper \cite{b14} gives speech recognition with timestamps, and faster-whisper \cite{b15} provides fast CTranslate2-accelerated inference with word-level timestamps on CPU. Shot boundaries can be found with PySceneDetect or TransNet V2 \cite{b16}. OpenCV \cite{b17} and optical flow \cite{b18} measure motion, and Librosa \cite{b19} gives audio energy, pitch and onsets.
+
+\subsection{Gaps}
+(1) Few studies treat cut rhythm, speech emphasis, caption timing and pacing together. (2) One video mixes editing habits with content. (3) Tools do not provide one editable description of a creator's style. (4) Public datasets come from films, not short-form creators. (5) Style words such as ``energetic'' must be mapped to measurable values. Our novelty claim covers only the papers we reviewed.
+
+\section{The StyleCut System}
+\subsection{Overview}
+Fig.~\ref{fig:arch} shows the pipeline: input, preprocessing, Edit Fingerprint, cut selection, EDL, FFmpeg rendering, and final video. The fingerprint comes from one of two branches. The \emph{Style Extraction Engine} measures it from a reference video paired with hand-logged cut timestamps (because automatic scene detectors miss jump cuts in single-camera footage). The \emph{Style Translator} turns a text prompt into a fingerprint with the same fields. Because both branches use the same format, the later stages do not depend on which one was used.
+
+\begin{figure*}[!t]
+\centering
+\safefig{0.85\textwidth}{fig1_architecture.png}
+\caption{Architecture of StyleCut: two style inputs, one shared Edit Fingerprint, and an automatic rendering pipeline.}
+\label{fig:arch}
+\end{figure*}
+
+\subsection{Preprocessing}
+The audio is separated from the video at 16~kHz mono using FFmpeg. Speech is transcribed with word-level timestamps using \texttt{faster-whisper} \cite{b15}. PySceneDetect detects scene changes, while reference jump cuts are logged explicitly in CSV because frame-difference scene detection misses single-camera jump cuts. Librosa computes short-time RMS energy, YIN fundamental frequency ($f_0$), spectral onsets and voiced/silent pause intervals. OpenCV computes dense Farneback optical-flow magnitudes at 10~fps. All signals are cached as JSON so subsequent runs are fast.
+
+\subsection{Edit Fingerprint}
+The Edit Fingerprint is a compact JSON profile covering seven components, summarised in Table~\ref{tab:fp}. The \emph{cut rate} is the number of cuts divided by the video length. The \emph{mean shot length} and its \emph{spread} show how long shots usually last and how much they vary, together with a \emph{target pause length}. The \emph{pacing profile} is the cut rate across $K=6$ equal normalised slices of the video, stored for comparing temporal pacing during evaluation. The \emph{emphasis alignment} measures how close cuts fall to emphasised words (words in the top 20\% of RMS energy or pitch deviation), storing the mean offset and the share of cuts within 150~ms. The \emph{caption block} stores onset offset relative to the first spoken word, mean duration, maximum words per caption, and normalised vertical position. The \emph{transition shares} give the fraction of hard cuts, jump cuts and dissolves.
+
+\begin{table}[!t]
+\caption{Edit Fingerprint Parameters}
+\label{tab:fp}
+\centering\scriptsize
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{@{}p{0.14\columnwidth}p{0.40\columnwidth}p{0.32\columnwidth}@{}}
+\toprule
+Parameter & Meaning & Unit \\
+\midrule
+$r$ & Cuts per second & cuts/s \\
+$\mu_d,\sigma_d$ & Mean and spread of shot length & seconds \\
+$p$ & Cut rate over normalised time & $K=6$ bins \\
+$e$ & Cut alignment with emphasis & s; fraction \\
+$c$ & Caption timing and layout & ms; s; words; frame $y$ \\
+$\pi$ & Transition type shares (hard, jump, dissolve) & sums to 1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{Limitation.} One video mixes style with content: a slow talk has few cuts whatever the editor prefers. We therefore treat the fingerprint as an estimate, not ground truth.
+
+\subsection{Text-Prompt Branch}
+A description such as ``fast cuts, bold captions, short pauses'' is turned into a fingerprint by an instruction-tuned language model. The model is given measured description--fingerprint pairs as few-shot examples \cite{b20} and must answer in JSON only. The answer is then checked: types must be correct, values must be in range, and values must agree with each other (for example, $r\approx 1/\mu_d$, $\sigma_d\ge0$, and $\pi$ sums to one). If a check fails, the model is asked to correct its answer, and after repeated failures a default profile is used. The user can see the resulting values and change them.
+
+\subsection{Rule-Based Cut Selection}
+Candidate cut points come from word gaps, long-pause edges (0.15~s inside pauses $>0.4$~s), and detected shot boundaries. Candidates inside a spoken word (with a 20~ms safety margin) are removed first, so speech is never cut through. Each remaining candidate gets a score that sums four weighted cues:
+\begin{itemize}
+\item \textbf{Pause:} longer silence around the candidate is better (saturating at 0.5~s).
+\item \textbf{Emphasis:} proximity to an emphasised word shifted by the reference's average offset.
+\item \textbf{Audio onset:} proximity to a Librosa audio onset.
+\item \textbf{Calm motion:} lower Farneback optical-flow magnitude at the cut frame.
+\end{itemize}
+The fingerprint adds a shot-length term: consecutive cuts are rewarded via a Gaussian match to the target mean shot length $\mu_d$ (with spread $\max(\sigma_d, 0.3)$), and shots outside $[\max(0.4, \mu_d - k\sigma_d),\, \mu_d + k\sigma_d]$ are disallowed (widening $k$ only if no valid path exists). A dynamic-programming search picks the sequence of cuts maximising total score from $0$ to $T$. The pacing profile is not used in cut selection; it is reserved for evaluation.
+
+\subsection{Caption Transfer}
+Words of the new footage are grouped into captions up to the reference's \texttt{max\_words}, breaking early at sentence-ending punctuation or pauses $>0.5$~s. Each caption starts at $o=\max(t_{\text{word}}+\delta_c, 0)$, where $\delta_c$ is the reference onset offset, and ends before the next caption onset or at $\max(o + 1.5\bar{d}_c, t_{\text{word\_end}})$. Vertical placement uses the normalised reference $y$ fraction clamped within frame-safe bounds.
+
+\subsection{EDL and Rendering}
+Cuts, shortened pauses, transitions and captions are compiled into a timestamped Edit Decision List (EDL). When a cut falls inside a pause longer than the style's target pause $\tau_p$, the middle of the silence is trimmed so the remaining pause equals $\tau_p$. Transitions are allocated deterministically across cut boundaries to match the fingerprint's transition shares $\pi$:
+\begin{itemize}
+\item \textbf{Jump cuts} shorten the pause to $\tau_p$ and alternate the video framing between normal ($1.0\times$) and a $1.12\times$ centre punch-in zoom so cuts remain visually distinct in single-camera footage.
+\item \textbf{Hard cuts} splice directly across the shortened pause without zoom alternation.
+\item \textbf{Dissolves} render smooth cross-fades via FFmpeg's \texttt{xfade} video filter and \texttt{acrossfade} audio filter (up to 0.28~s, clamped to segment durations).
+\end{itemize}
+Captions are mapped onto the output timeline and burned in using OpenCV and Pillow (or FFmpeg \texttt{libass} when available). Cached preprocessing signals are reused when style parameters are changed.
+
+\section{Experimental Setup}
+\subsection{Data}
+We constructed an evaluation dataset from non-overlapping segments of open-licence English speaking videos on Wikimedia Commons (CC~BY~3.0 TEDx talks by Tom Scott and Kees Moeliker, and CC~BY-SA~4.0 Wikitongues English recordings). The dataset comprises 12 raw talking-head clips (300.2~s / 5.00~min total, 25.0~s per clip) and 3 separate reference clips (90.0~s / 1.50~min total, 30.0~s per clip). Four raw clips (\texttt{clip01}--\texttt{clip04}) were used to grid-search cue weights via \texttt{tune.py}, yielding tuned weights $w_{\text{pause}}=2.0$, $w_{\text{emph}}=0.5$, $w_{\text{onset}}=0.5$, $w_{\text{motion}}=0.5$, $w_{\text{style}}=2.0$ (training Cut F1 $= 0.614$). The remaining eight clips (\texttt{clip05}--\texttt{clip12}) were held out for testing.
+
+Three editing styles were defined and annotated from linguistic and breath-pause boundaries: \emph{fast\_jump} ($\mu_d=2.500$~s, $\tau_p=0.360$~s, 72.7\% jump / 27.3\% hard cuts, 3-word captions at $-39$~ms offset), \emph{balanced\_creator} ($\mu_d=3.333$~s, 50.0\% hard / 37.5\% jump / 12.5\% dissolve, 3-word captions at $0$~ms offset), and \emph{calm\_narrative} ($\mu_d=4.286$~s, 66.7\% hard / 33.3\% dissolve, 5-word captions at $+29$~ms offset). One Edit Fingerprint per style was measured exclusively from the separate 30~s reference clips via \texttt{run\_stylecut.py fingerprint}, giving $3 \times 8 = 24$ held-out clip--style test evaluations per method. Only fingerprints and cached signals were stored for style transfer.
+
+\subsection{Baselines}
+We compared StyleCut with: (B1) silence removal (cutting at midpoints of pauses $\ge 0.3$~s), (B2) cuts at fixed intervals equal to the style's $\mu_d$, and (B3) random cuts at the style's cut rate $r$. All baselines use hard cuts and default caption settings.
+
+\subsection{Metrics}
+We use five objective measures on the raw-clip timeline: (1) \emph{Cut F1}: greedy one-to-one matching within a 200~ms tolerance. (2) \emph{Caption timing error}: mean distance (ms) from each target caption start to the nearest produced caption onset. (3) \emph{Pacing RMSE}: root-mean-square error between 6-bin normalised pacing profiles. (4) \emph{Transition JSD}: Jensen--Shannon divergence \cite{b24} between the produced EDL's transition mix and the target mix. (5) \emph{In-word rate and RTF}: fraction of cuts falling inside a spoken word (20~ms margin) and processing real-time factor ($\text{time}/T$). For human evaluation, 5 participants (\texttt{P01}--\texttt{P05}) each rated 12 randomised, blinded pairs (60 paired ratings total) comparing StyleCut against the baselines after watching the reference clip, using 5-point Likert scales for style similarity and watchability plus A/B/Tie preference.
+
+\section{Results}
+Table~\ref{tab:res} summarises the held-out test results across all 24 clip--style pairs.
+
+\begin{table*}[!t]
+\caption{Objective results (mean $\pm$ std over 24 held-out test clip--style pairs)}
+\label{tab:res}
+\centering\scriptsize
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Method & Cut F1 ($\uparrow$) & Caption err, ms ($\downarrow$) & Pacing RMSE ($\downarrow$) & Transition JSD ($\downarrow$) & In-word rate ($\downarrow$) & RTF ($\downarrow$) \\
+\midrule
+B1 Silence removal & $0.751 \pm 0.153$ & $173.111 \pm 119.162$ & $0.139 \pm 0.065$ & $0.354 \pm 0.145$ & $0.104 \pm 0.156$ & $0.102 \pm 0.016$ \\
+B2 Fixed interval  & $0.083 \pm 0.114$ & $173.111 \pm 119.162$ & $0.184 \pm 0.059$ & $0.354 \pm 0.145$ & $0.732 \pm 0.192$ & $0.102 \pm 0.016$ \\
+B3 Random          & $0.076 \pm 0.102$ & $173.111 \pm 119.162$ & $0.280 \pm 0.059$ & $0.354 \pm 0.145$ & $0.721 \pm 0.207$ & $0.102 \pm 0.016$ \\
+StyleCut (video)   & $0.575 \pm 0.196$ & $\mathbf{139.375 \pm 113.629}$ & $0.219 \pm 0.110$ & $\mathbf{0.015 \pm 0.018}$ & $\mathbf{0.000 \pm 0.000}$ & $0.102 \pm 0.016$ \\
+StyleCut (prompt)  & $0.565 \pm 0.220$ & $146.026 \pm 115.438$ & $0.213 \pm 0.111$ & $0.044 \pm 0.040$ & $\mathbf{0.000 \pm 0.000}$ & $0.102 \pm 0.016$ \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[!t]
+\centering
+\safefig{0.96\textwidth}{fig2_timeline_example.png}
+\caption{Qualitative cut placement on held-out \texttt{clip05} (\emph{fast\_jump} style). Top: spoken words, pauses, audio RMS, emphasis markers, and cuts per method ($\times$ marks cuts falling inside a spoken word). Bottom: rendered frames showing $1.0\times$ / $1.12\times$ jump-cut punch-in framing and burned-in captions.}
+\label{fig:timeline}
+\end{figure*}
+
+\begin{figure*}[!t]
+\centering
+\safefig{0.96\textwidth}{fig3_results_charts.png}
+\caption{Summary of measured results: (a) Cut F1 across the three editing styles, (b) speech safety via in-word cut rate, and (c) blinded viewer preference across 60 paired ratings.}
+\label{fig:charts}
+\end{figure*}
+
+\emph{Objective results.} Both StyleCut branches achieve zero speech violations across all 24 test runs ($\text{in-word rate} = 0.000$), whereas B2 and B3 cut inside words on $73.2\%$ and $72.1\%$ of cuts, and B1 still cuts inside words $10.4\%$ of the time due to brief acoustic dips (illustrated in Fig.~\ref{fig:timeline} and Fig.~\ref{fig:charts}(b)). StyleCut (video) achieves the lowest caption timing error ($139.375 \pm 113.629$~ms) and transition JSD ($0.015 \pm 0.018$), with StyleCut (prompt) close behind ($146.026$~ms caption error, $0.044$ JSD, and $0.565$ Cut F1 vs.\ $0.575$ for the video branch). Both StyleCut branches outperform B2 ($0.083$) and B3 ($0.076$) by roughly $7\times$ on Cut F1, performing best on \emph{fast\_jump} ($0.652$) and \emph{balanced\_creator} ($0.606$) (Fig.~\ref{fig:charts}(a)). The main failure mode occurs on \emph{calm\_narrative} ($\text{F1} = 0.467$ for the video branch): because the dynamic-programming objective sums positive cut scores without an insertion penalty, it selects an average of $7.6$ cuts per 25~s clip instead of the slower target cadence, allowing B1 ($5.8$ cuts per clip) to score higher on raw Cut F1 ($0.751$) and Pacing RMSE ($0.139$) despite ignoring style captions, transitions and speech boundaries.
+
+\emph{Prompt branch.} Using the two measured fingerprints from \texttt{ref\_fast.mp4} and \texttt{ref\_calm.mp4} as few-shot examples in \texttt{prompt2style.py} with a local Ollama \texttt{qwen2.5:1.5b} model, $8/8$ ($100.0\%$) style descriptions produced schema-valid JSON on the first attempt ($0/8$ fell back to the default profile), and the three style prompts transferred to held-out test clips nearly identically to the reference-video branch ($0.565$ vs.\ $0.575$ Cut F1).
+
+\emph{Viewer study.} Across 60 blinded paired ratings from 5 participants (12 balanced pairs per participant; Table~\ref{tab:user} and Fig.~\ref{fig:charts}(c)), StyleCut achieved higher overall watchability ($3.55 \pm 1.10$ vs.\ $3.43 \pm 1.01$ for baselines), matched overall style similarity ($3.52 \pm 1.06$ vs.\ $3.52 \pm 1.01$), and won overall preference ($46.7\%$ StyleCut vs.\ $38.3\%$ baseline, with $15.0\%$ ties). Broken down by baseline, participants strongly preferred StyleCut over B2 Fixed interval ($75.0\%$ vs.\ $20.0\%$, watchability $3.75$ vs.\ $3.20$) and B3 Random ($47.6\%$ vs.\ $33.3\%$, watchability $3.62$ vs.\ $3.48$). Consistent with the objective Cut F1 gap on slow clips, B1 Silence removal was preferred over StyleCut ($63.2\%$ vs.\ $15.8\%$, watchability $3.63$ vs.\ $3.26$), confirming that participants notice when StyleCut over-cuts relative to natural pause frequency.
+
+\begin{table}[!t]
+\caption{Blinded viewer study (5 participants, 60 paired ratings)}
+\label{tab:user}
+\centering\scriptsize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Comparison & $n$ & Similarity (SC vs.\ Base) & Watchability (SC vs.\ Base) & SC / Base / Tie (\%) \\
+\midrule
+vs.\ B1 Silence & 19 & 3.68 vs.\ 3.84 & 3.26 vs.\ 3.63 & 15.8 / 63.2 / 21.1 \\
+vs.\ B2 Fixed   & 20 & 3.35 vs.\ 3.25 & 3.75 vs.\ 3.20 & 75.0 / 20.0 / 5.0 \\
+vs.\ B3 Random  & 21 & 3.52 vs.\ 3.48 & 3.62 vs.\ 3.48 & 47.6 / 33.3 / 19.0 \\
+\midrule
+Overall         & 60 & 3.52 vs.\ 3.52 & 3.55 vs.\ 3.43 & 46.7 / 38.3 / 15.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{Speed.} End-to-end signal preprocessing and cut selection run at an average real-time factor of $0.102 \pm 0.016$ on CPU (roughly $10\times$ faster than real time), with \texttt{faster-whisper} transcription and dense optical flow accounting for most of the preprocessing cost while dynamic-programming selection takes milliseconds.
+
+\section{Discussion and Limitations}
+\begin{itemize}
+\item \textbf{Small data.} Paired raw and edited footage from short-form creators is hard to get, and licences often block reuse. Our evaluation uses open-licence talking-head clips and structured target annotations, and stores fingerprints rather than copyrighted reference media.
+\item \textbf{Style versus content.} A single reference video is one sample of a creator's habits, so fingerprints are estimates.
+\item \textbf{Meaning.} The rules avoid cutting inside words, but they cannot judge whether a pause carries rhetorical meaning. Human review is still needed.
+\item \textbf{Ethics.} Copying a creator's style raises consent and impersonation concerns. Only timing statistics are copied, never content.
+\item \textbf{Future work.} Adding a cut-count regulariser to prevent over-cutting in slow styles, a Transformer or BiLSTM cut predictor \cite{b21,b22,b23}, and expanding human evaluation across more creators and viewers.
+\end{itemize}
+
+\section{Conclusion}
+We presented StyleCut, which captures a creator's editing style as a simple Edit Fingerprint from either a reference video or a text prompt and applies it to new footage. The pipeline is implemented end to end, from \texttt{faster-whisper} transcription and dynamic-programming cut selection to caption transfer and FFmpeg rendering with jump cuts, hard cuts and dissolves. On 24 held-out test evaluations, StyleCut achieved $0.000$ in-word cut rate, $139.4$~ms / $146.0$~ms caption timing error, $0.015$ / $0.044$ transition JSD, and $0.575$ / $0.565$ Cut F1 across the video and local-Ollama prompt branches at $0.102\times$ real time on CPU, and was preferred overall ($46.7\%$ vs.\ $38.3\%$) in a 5-participant, 60-pair blinded viewer study. We hope this lowers the barrier for beginner creators.
+
+\section*{Acknowledgment}
+\noindent We thank our faculty guide for guidance and support during this work.
+
+\begin{thebibliography}{99}\footnotesize
+\setlength{\itemsep}{0pt}
+\bibitem{b1} H.-Y. Wu, F. Pal\`u, R. Ranon, and M. Christie, ``Thinking like a director: Film editing patterns for virtual cinematographic storytelling,'' \emph{ACM Trans. Multimedia Comput. Commun. Appl.}, vol. 14, no. 4, Art. 81, pp. 1--22, 2018, doi: 10.1145/3241057.
+\bibitem{b2} F. Berthouzoz, W. Li, and M. Agrawala, ``Tools for placing cuts and transitions in interview video,'' \emph{ACM Trans. Graph.}, vol. 31, no. 4, Art. 67, 2012.
+\bibitem{b3} M. Leake, A. Davis, A. Truong, and M. Agrawala, ``Computational video editing for dialogue-driven scenes,'' \emph{ACM Trans. Graph.}, vol. 36, no. 4, Art. 130, 2017.
+\bibitem{b4} A. Truong, F. Berthouzoz, W. Li, and M. Agrawala, ``QuickCut: An interactive tool for editing narrated video,'' in \emph{Proc. ACM Symp. User Interface Softw. Technol. (UIST)}, 2016, pp. 497--507.
+\bibitem{b5} B. Huber, H. Shin, B. Russell, O. Wang, and G. J. Mysore, ``B-Script: Transcript-based B-roll video editing with recommendations,'' in \emph{Proc. ACM CHI Conf. Human Factors Comput. Syst.}, 2019, Paper 81.
+\bibitem{b6} L. A. Gatys, A. S. Ecker, and M. Bethge, ``Image style transfer using convolutional neural networks,'' in \emph{Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)}, 2016, pp. 2414--2423.
+\bibitem{b7} N. Frey, P. Chi, W. Yang, and I. Essa, ``Automatic non-linear video editing transfer,'' arXiv preprint arXiv:2105.06988, 2021.
+\bibitem{b8} A. Pardo, F. Caba Heilbron, J. L. Alc\'azar, A. Thabet, and B. Ghanem, ``Learning to cut by watching movies,'' in \emph{Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)}, 2021, pp. 6858--6868.
+\bibitem{b9} CapCut, ``A comprehensive CapCut tutorial for beginners,'' CapCut. [Online]. Available: \url{https://www.capcut.com/resource/capcut-tutorial-for-beginners}
+\bibitem{b10} Descript, ``Edit like a doc,'' Descript Help Center. [Online]. Available: \url{https://help.descript.com/getting-started/edit-like-a-doc}
+\bibitem{b11} Y. Shen, L. Zhang, K. Xu, and X. Jin, ``AutoTransition: Learning to recommend video transition effects,'' in \emph{Proc. Eur. Conf. Comput. Vis. (ECCV)}, 2022.
+\bibitem{b12} A. Pardo, F. Caba Heilbron, J. L. Alc\'azar, A. Thabet, and B. Ghanem, ``MovieCuts: A new dataset and benchmark for cut type recognition,'' in \emph{Proc. Eur. Conf. Comput. Vis. (ECCV)}, 2022.
+\bibitem{b13} Q. Huang, Y. Xiong, A. Rao, J. Wang, and D. Lin, ``MovieNet: A holistic dataset for movie understanding,'' in \emph{Proc. Eur. Conf. Comput. Vis. (ECCV)}, 2020, pp. 709--727.
+\bibitem{b14} A. Radford, J. W. Kim, T. Xu, G. Brockman, C. McLeavey, and I. Sutskever, ``Robust speech recognition via large-scale weak supervision,'' in \emph{Proc. Int. Conf. Mach. Learn. (ICML)}, PMLR vol. 202, 2023, pp. 28492--28518.
+\bibitem{b15} SYSTRAN, ``faster-whisper: Faster Whisper transcription with CTranslate2,'' GitHub repository. [Online]. Available: \url{https://github.com/SYSTRAN/faster-whisper}
+\bibitem{b16} T. Sou\v{c}ek and J. Loko\v{c}, ``TransNet V2: An effective deep network architecture for fast shot transition detection,'' arXiv preprint arXiv:2008.04838, 2020.
+\bibitem{b17} G. Bradski, ``The OpenCV library,'' \emph{Dr. Dobb's J. Softw. Tools}, vol. 25, no. 11, pp. 120--125, 2000.
+\bibitem{b18} B. K. P. Horn and B. G. Schunck, ``Determining optical flow,'' \emph{Artif. Intell.}, vol. 17, nos. 1--3, pp. 185--203, 1981.
+\bibitem{b19} B. McFee et al., ``librosa: Audio and music signal analysis in Python,'' in \emph{Proc. 14th Python Sci. Conf.}, 2015, pp. 18--25.
+\bibitem{b20} T. Brown et al., ``Language models are few-shot learners,'' in \emph{Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)}, vol. 33, 2020, pp. 1877--1901.
+\bibitem{b21} S. Hochreiter and J. Schmidhuber, ``Long short-term memory,'' \emph{Neural Comput.}, vol. 9, no. 8, pp. 1735--1780, 1997.
+\bibitem{b22} M. Schuster and K. K. Paliwal, ``Bidirectional recurrent neural networks,'' \emph{IEEE Trans. Signal Process.}, vol. 45, no. 11, pp. 2673--2681, Nov. 1997.
+\bibitem{b23} A. Vaswani et al., ``Attention is all you need,'' in \emph{Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)}, vol. 30, 2017, pp. 5998--6008.
+\bibitem{b24} J. Lin, ``Divergence measures based on the Shannon entropy,'' \emph{IEEE Trans. Inf. Theory}, vol. 37, no. 1, pp. 145--151, Jan. 1991.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,Alignment,MarginL,MarginR,MarginV,Outline,Shadow
+Style: Default,Arial,21,&H00FFFFFF,&H00000000,&H00000000,1,5,40,40,0,3,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:01.48,Default,,0,0,0,,{\pos(427,374)}I mean, so being
+Dialogue: 0,0:00:01.50,0:00:02.62,Default,,0,0,0,,{\pos(427,374)}able to actually contribute
+Dialogue: 0,0:00:02.64,0:00:03.62,Default,,0,0,0,,{\pos(427,374)}the knowledge that I
+Dialogue: 0,0:00:03.64,0:00:05.12,Default,,0,0,0,,{\pos(427,374)}have is also an
+Dialogue: 0,0:00:05.14,0:00:06.68,Default,,0,0,0,,{\pos(427,374)}exciting part of Wikipedia.
+Dialogue: 0,0:00:06.86,0:00:08.62,Default,,0,0,0,,{\pos(427,374)}So what do I
+Dialogue: 0,0:00:08.64,0:00:09.50,Default,,0,0,0,,{\pos(427,374)}do for Wikipedia?
+Dialogue: 0,0:00:09.68,0:00:10.86,Default,,0,0,0,,{\pos(427,374)}Well, I've been editing
+Dialogue: 0,0:00:10.88,0:00:11.80,Default,,0,0,0,,{\pos(427,374)}Wikipedia for a while
+Dialogue: 0,0:00:11.82,0:00:14.68,Default,,0,0,0,,{\pos(427,374)}since 2011 and I've
+Dialogue: 0,0:00:14.70,0:00:15.78,Default,,0,0,0,,{\pos(427,374)}been very interested in
+Dialogue: 0,0:00:15.80,0:00:18.32,Default,,0,0,0,,{\pos(427,374)}African cinema and African
+Dialogue: 0,0:00:18.34,0:00:19.90,Default,,0,0,0,,{\pos(427,374)}arts and general.
+Dialogue: 0,0:00:19.92,0:00:21.10,Default,,0,0,0,,{\pos(427,374)}And that's basically what
+Dialogue: 0,0:00:21.12,0:00:22.71,Default,,0,0,0,,{\pos(427,374)}I contribute about.

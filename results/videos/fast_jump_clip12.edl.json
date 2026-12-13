@@ -1,0 +1,210 @@
+{
+  "video": "data/raw/clip12.mp4",
+  "segments": [
+    {
+      "src_in": 0.0,
+      "src_out": 0.82,
+      "zoom": 1.0,
+      "transition_after": "jump",
+      "dissolve_s": 0.0,
+      "out_start": 0.0
+    },
+    {
+      "src_in": 2.32,
+      "src_out": 10.0,
+      "zoom": 1.12,
+      "transition_after": "jump",
+      "dissolve_s": 0.0,
+      "out_start": 0.82
+    },
+    {
+      "src_in": 11.38,
+      "src_out": 13.14,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 8.5
+    },
+    {
+      "src_in": 13.5,
+      "src_out": 14.84,
+      "zoom": 1.0,
+      "transition_after": "jump",
+      "dissolve_s": 0.0,
+      "out_start": 10.26
+    },
+    {
+      "src_in": 14.96,
+      "src_out": 22.47,
+      "zoom": 1.12,
+      "transition_after": "jump",
+      "dissolve_s": 0.0,
+      "out_start": 11.6
+    },
+    {
+      "src_in": 23.99,
+      "src_out": 25.0333,
+      "zoom": 1.0,
+      "transition_after": null,
+      "dissolve_s": 0.0,
+      "out_start": 19.11
+    }
+  ],
+  "transitions_used": {
+    "hard": 0.2,
+    "jump": 0.8,
+    "dissolve": 0.0
+  },
+  "captions": [
+    {
+      "text": "so much fun.",
+      "onset": 0.0,
+      "word_end": 0.64,
+      "y": 0.72,
+      "end": 0.82,
+      "start": 0.0
+    },
+    {
+      "text": "I think it's",
+      "onset": 2.461,
+      "word_end": 3.94,
+      "y": 0.72,
+      "end": 2.381,
+      "start": 0.961
+    },
+    {
+      "text": "a waste and",
+      "onset": 3.901,
+      "word_end": 4.62,
+      "y": 0.72,
+      "end": 3.061,
+      "start": 2.401
+    },
+    {
+      "text": "people should continue",
+      "onset": 4.581,
+      "word_end": 6.9,
+      "y": 0.72,
+      "end": 5.341,
+      "start": 3.081
+    },
+    {
+      "text": "writing articles and",
+      "onset": 6.861000000000001,
+      "word_end": 8.76,
+      "y": 0.72,
+      "end": 7.201,
+      "start": 5.361
+    },
+    {
+      "text": "editing Wikipedia.",
+      "onset": 8.721,
+      "word_end": 9.82,
+      "y": 0.72,
+      "end": 8.32,
+      "start": 7.221
+    },
+    {
+      "text": "For the organizers,",
+      "onset": 11.521,
+      "word_end": 12.96,
+      "y": 0.72,
+      "end": 10.08,
+      "start": 8.641
+    },
+    {
+      "text": "for the teachers,",
+      "onset": 13.641,
+      "word_end": 14.66,
+      "y": 0.72,
+      "end": 11.42,
+      "start": 10.401
+    },
+    {
+      "text": "one way to",
+      "onset": 15.101,
+      "word_end": 16.46,
+      "y": 0.72,
+      "end": 13.041,
+      "start": 11.741
+    },
+    {
+      "text": "make sure that",
+      "onset": 16.421,
+      "word_end": 18.08,
+      "y": 0.72,
+      "end": 14.661,
+      "start": 13.061
+    },
+    {
+      "text": "people would stay",
+      "onset": 18.040999999999997,
+      "word_end": 19.03,
+      "y": 0.72,
+      "end": 15.611,
+      "start": 14.681
+    },
+    {
+      "text": "in Wikipedia is",
+      "onset": 18.991,
+      "word_end": 21.25,
+      "y": 0.72,
+      "end": 17.831,
+      "start": 15.631
+    },
+    {
+      "text": "not to lose",
+      "onset": 21.211,
+      "word_end": 21.77,
+      "y": 0.72,
+      "end": 18.351,
+      "start": 17.851
+    },
+    {
+      "text": "contact.",
+      "onset": 21.730999999999998,
+      "word_end": 22.29,
+      "y": 0.72,
+      "end": 19.11,
+      "start": 18.371
+    },
+    {
+      "text": "Just...",
+      "onset": 24.131,
+      "word_end": 24.97,
+      "y": 0.72,
+      "end": 20.153,
+      "start": 19.251
+    }
+  ],
+  "fingerprint": {
+    "schema_version": "0.1",
+    "cut_rate_per_s": 0.3667,
+    "mean_shot_s": 2.5,
+    "shot_std_s": 1.102,
+    "pause_target_s": 0.36,
+    "emphasis": {
+      "mean_offset_s": -0.143,
+      "aligned_share": 0.182
+    },
+    "caption": {
+      "onset_offset_ms": -39,
+      "mean_duration_s": 0.673,
+      "max_words": 3,
+      "anchor_y": 0.72
+    },
+    "transitions": {
+      "hard": 0.2727,
+      "jump": 0.7273,
+      "dissolve": 0.0
+    },
+    "pacing_profile": [
+      0.6,
+      0.2,
+      0.4,
+      0.4,
+      0.2,
+      0.4
+    ]
+  }
+}

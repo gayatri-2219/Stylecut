@@ -1,0 +1,326 @@
+{
+  "model": "qwen2.5:1.5b",
+  "n_prompts": 8,
+  "n_valid_first_try": 8,
+  "n_valid_after_retry": 8,
+  "n_used_default": 0,
+  "mean_elapsed_s": 5.817,
+  "records": [
+    {
+      "name": "fast_jump",
+      "description": "fast jump cuts, short 3-word captions, tight pauses, energetic",
+      "elapsed_s": 8.374,
+      "valid_first_try": true,
+      "attempts": 1,
+      "used_default": false,
+      "post_validate_errs": [],
+      "fingerprint": {
+        "schema_version": "0.1",
+        "cut_rate_per_s": 0.3667,
+        "mean_shot_s": 2.5,
+        "shot_std_s": 1.102,
+        "pause_target_s": 0.36,
+        "emphasis": {
+          "mean_offset_s": -0.143,
+          "aligned_share": 0.182
+        },
+        "caption": {
+          "onset_offset_ms": -39,
+          "mean_duration_s": 0.673,
+          "max_words": 3,
+          "anchor_y": 0.72,
+          "style": "energetic"
+        },
+        "transitions": {
+          "hard": 0.2727,
+          "jump": 0.7273,
+          "dissolve": 0.0
+        },
+        "pacing_profile": [
+          0.6,
+          0.2,
+          0.4,
+          0.4,
+          0.2,
+          0.4
+        ]
+      }
+    },
+    {
+      "name": "balanced_creator",
+      "description": "balanced creator pacing, moderate pauses, concise 3-word lower captions, mix of hard and jump cuts",
+      "elapsed_s": 5.699,
+      "valid_first_try": true,
+      "attempts": 1,
+      "used_default": false,
+      "post_validate_errs": [],
+      "fingerprint": {
+        "schema_version": "0.1",
+        "cut_rate_per_s": 0.3333,
+        "mean_shot_s": 3.5,
+        "shot_std_s": 1.154,
+        "pause_target_s": 0.45,
+        "emphasis": {
+          "mean_offset_s": -0.182,
+          "aligned_share": 0.154
+        },
+        "caption": {
+          "onset_offset_ms": -45,
+          "mean_duration_s": 0.791,
+          "max_words": 3,
+          "anchor_y": 0.78,
+          "style": "balanced"
+        },
+        "transitions": {
+          "hard": 0.5556,
+          "jump": 0.4444,
+          "dissolve": 0.0
+        },
+        "pacing_profile": [
+          0.5,
+          0.1,
+          0.3,
+          0.4,
+          0.2,
+          0.3
+        ]
+      }
+    },
+    {
+      "name": "calm_narrative",
+      "description": "calm narrative, longer shots, relaxed pauses, occasional dissolves",
+      "elapsed_s": 5.426,
+      "valid_first_try": true,
+      "attempts": 1,
+      "used_default": false,
+      "post_validate_errs": [],
+      "fingerprint": {
+        "schema_version": "0.1",
+        "cut_rate_per_s": 0.2,
+        "mean_shot_s": 4.286,
+        "shot_std_s": 1.745,
+        "pause_target_s": 0.44,
+        "emphasis": {
+          "mean_offset_s": 0.123,
+          "aligned_share": 0.0
+        },
+        "caption": {
+          "onset_offset_ms": 29,
+          "mean_duration_s": 1.791,
+          "max_words": 5,
+          "anchor_y": 0.84,
+          "style": "calm"
+        },
+        "transitions": {
+          "hard": 0.6667,
+          "jump": 0.0,
+          "dissolve": 0.3333
+        },
+        "pacing_profile": [
+          0.2,
+          0.0,
+          0.2,
+          0.4,
+          0.2,
+          0.2
+        ]
+      }
+    },
+    {
+      "name": "unseen_podcast",
+      "description": "relaxed podcast clip, 4-second shots, gentle pauses around 0.6s, 5-word bottom captions, mostly hard cuts",
+      "elapsed_s": 5.17,
+      "valid_first_try": true,
+      "attempts": 1,
+      "used_default": false,
+      "post_validate_errs": [],
+      "fingerprint": {
+        "schema_version": "0.1",
+        "cut_rate_per_s": 0.3,
+        "mean_shot_s": 4.2,
+        "shot_std_s": 1.5,
+        "pause_target_s": 0.6,
+        "emphasis": {
+          "mean_offset_s": 0.1,
+          "aligned_share": 0.0
+        },
+        "caption": {
+          "onset_offset_ms": 30,
+          "mean_duration_s": 1.5,
+          "max_words": 5,
+          "anchor_y": 0.8
+        },
+        "transitions": {
+          "hard": 0.7,
+          "jump": 0.2,
+          "dissolve": 0.1
+        },
+        "pacing_profile": [
+          0.2,
+          0.0,
+          0.2,
+          0.4,
+          0.2,
+          0.2
+        ]
+      }
+    },
+    {
+      "name": "unseen_explainer",
+      "description": "brisk tech explainer, 2-second shots, punchy jump cuts, 3-word captions slightly before speech",
+      "elapsed_s": 5.471,
+      "valid_first_try": true,
+      "attempts": 1,
+      "used_default": false,
+      "post_validate_errs": [],
+      "fingerprint": {
+        "schema_version": "0.1",
+        "cut_rate_per_s": 0.3333,
+        "mean_shot_s": 2.0,
+        "shot_std_s": 0.9486,
+        "pause_target_s": 0.22,
+        "emphasis": {
+          "mean_offset_s": -0.111,
+          "aligned_share": 0.154
+        },
+        "caption": {
+          "onset_offset_ms": -30,
+          "mean_duration_s": 0.778,
+          "max_words": 3,
+          "anchor_y": 0.78
+        },
+        "transitions": {
+          "hard": 0.4444,
+          "jump": 0.5556,
+          "dissolve": 0.0
+        },
+        "pacing_profile": [
+          0.6,
+          0.2,
+          0.4,
+          0.4,
+          0.2,
+          0.4
+        ]
+      }
+    },
+    {
+      "name": "unseen_vlog",
+      "description": "energetic daily vlog, rapid 1.8s cuts, minimal pauses, bold short captions in the lower third",
+      "elapsed_s": 5.391,
+      "valid_first_try": true,
+      "attempts": 1,
+      "used_default": false,
+      "post_validate_errs": [],
+      "fingerprint": {
+        "schema_version": "0.1",
+        "cut_rate_per_s": 0.4545,
+        "mean_shot_s": 1.5,
+        "shot_std_s": 0.866,
+        "pause_target_s": 0.3,
+        "emphasis": {
+          "mean_offset_s": -0.182,
+          "aligned_share": 0.154
+        },
+        "caption": {
+          "onset_offset_ms": -45,
+          "mean_duration_s": 0.673,
+          "max_words": 3,
+          "anchor_y": 0.72,
+          "style": "energetic"
+        },
+        "transitions": {
+          "hard": 0.2727,
+          "jump": 0.7273,
+          "dissolve": 0.0
+        },
+        "pacing_profile": [
+          0.6,
+          0.2,
+          0.4,
+          0.4,
+          0.2,
+          0.4
+        ]
+      }
+    },
+    {
+      "name": "unseen_tutorial",
+      "description": "steady tutorial walkthrough, 3.5s shots, clear pauses, 4-word captions aligned to speech, mostly hard cuts",
+      "elapsed_s": 5.441,
+      "valid_first_try": true,
+      "attempts": 1,
+      "used_default": false,
+      "post_validate_errs": [],
+      "fingerprint": {
+        "schema_version": "0.1",
+        "cut_rate_per_s": 0.25,
+        "mean_shot_s": 3.5,
+        "shot_std_s": 0.854,
+        "pause_target_s": 0.45,
+        "emphasis": {
+          "mean_offset_s": 0.182,
+          "aligned_share": 0.182
+        },
+        "caption": {
+          "onset_offset_ms": -29,
+          "mean_duration_s": 0.673,
+          "max_words": 3,
+          "anchor_y": 0.72
+        },
+        "transitions": {
+          "hard": 0.75,
+          "jump": 0.25,
+          "dissolve": 0.0
+        },
+        "pacing_profile": [
+          0.2,
+          0.0,
+          0.2,
+          0.4,
+          0.2,
+          0.2
+        ]
+      }
+    },
+    {
+      "name": "unseen_story",
+      "description": "slow thoughtful storytelling, 5s average shot length, long relaxed pauses, slow 6-word subtitles, some dissolves",
+      "elapsed_s": 5.564,
+      "valid_first_try": true,
+      "attempts": 1,
+      "used_default": false,
+      "post_validate_errs": [],
+      "fingerprint": {
+        "schema_version": "0.1",
+        "cut_rate_per_s": 0.15,
+        "mean_shot_s": 5.0,
+        "shot_std_s": 1.2,
+        "pause_target_s": 0.5,
+        "emphasis": {
+          "mean_offset_s": -0.1,
+          "aligned_share": 0.2
+        },
+        "caption": {
+          "onset_offset_ms": -45,
+          "mean_duration_s": 1.0,
+          "max_words": 6,
+          "anchor_y": 0.75
+        },
+        "transitions": {
+          "hard": 0.4,
+          "jump": 0.6,
+          "dissolve": 0.0
+        },
+        "pacing_profile": [
+          0.1,
+          0.0,
+          0.1,
+          0.2,
+          0.1,
+          0.1
+        ]
+      }
+    }
+  ]
+}

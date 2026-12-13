@@ -1,0 +1,186 @@
+{
+  "video": "data/raw/clip12.mp4",
+  "segments": [
+    {
+      "src_in": 0.0,
+      "src_out": 0.86,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.0
+    },
+    {
+      "src_in": 2.28,
+      "src_out": 10.04,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 0.86
+    },
+    {
+      "src_in": 11.34,
+      "src_out": 13.18,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 8.62
+    },
+    {
+      "src_in": 13.46,
+      "src_out": 14.88,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 10.46
+    },
+    {
+      "src_in": 14.92,
+      "src_out": 22.51,
+      "zoom": 1.0,
+      "transition_after": "hard",
+      "dissolve_s": 0.0,
+      "out_start": 11.88
+    },
+    {
+      "src_in": 23.95,
+      "src_out": 25.0333,
+      "zoom": 1.0,
+      "transition_after": null,
+      "dissolve_s": 0.0,
+      "out_start": 19.47
+    }
+  ],
+  "transitions_used": {
+    "hard": 1.0,
+    "jump": 0.0,
+    "dissolve": 0.0
+  },
+  "captions": [
+    {
+      "text": "so much fun.",
+      "onset": 0.0,
+      "word_end": 0.64,
+      "y": 0.78,
+      "end": 0.86,
+      "start": 0.0
+    },
+    {
+      "text": "I think it's a",
+      "onset": 2.5,
+      "word_end": 4.02,
+      "y": 0.78,
+      "end": 2.58,
+      "start": 1.08
+    },
+    {
+      "text": "waste and people should",
+      "onset": 4.02,
+      "word_end": 5.46,
+      "y": 0.78,
+      "end": 4.02,
+      "start": 2.6
+    },
+    {
+      "text": "continue writing articles and",
+      "onset": 5.46,
+      "word_end": 8.76,
+      "y": 0.78,
+      "end": 7.32,
+      "start": 4.04
+    },
+    {
+      "text": "editing Wikipedia.",
+      "onset": 8.76,
+      "word_end": 9.82,
+      "y": 0.78,
+      "end": 8.62,
+      "start": 7.34
+    },
+    {
+      "text": "For the organizers,",
+      "onset": 11.56,
+      "word_end": 12.96,
+      "y": 0.78,
+      "end": 10.46,
+      "start": 8.84
+    },
+    {
+      "text": "for the teachers, one",
+      "onset": 13.68,
+      "word_end": 15.96,
+      "y": 0.78,
+      "end": 12.9,
+      "start": 10.68
+    },
+    {
+      "text": "way to make sure",
+      "onset": 15.96,
+      "word_end": 17.06,
+      "y": 0.78,
+      "end": 14.0,
+      "start": 12.92
+    },
+    {
+      "text": "that people would stay",
+      "onset": 17.06,
+      "word_end": 19.03,
+      "y": 0.78,
+      "end": 15.97,
+      "start": 14.02
+    },
+    {
+      "text": "in Wikipedia is not",
+      "onset": 19.03,
+      "word_end": 21.47,
+      "y": 0.78,
+      "end": 18.41,
+      "start": 15.99
+    },
+    {
+      "text": "to lose contact.",
+      "onset": 21.47,
+      "word_end": 22.29,
+      "y": 0.78,
+      "end": 19.47,
+      "start": 18.43
+    },
+    {
+      "text": "Just...",
+      "onset": 24.17,
+      "word_end": 24.97,
+      "y": 0.78,
+      "end": 20.553,
+      "start": 19.69
+    }
+  ],
+  "fingerprint": {
+    "schema_version": "0.1",
+    "cut_rate_per_s": 0.2,
+    "mean_shot_s": 4.286,
+    "shot_std_s": 1.745,
+    "pause_target_s": 0.44,
+    "emphasis": {
+      "mean_offset_s": 0.123,
+      "aligned_share": 0.0
+    },
+    "caption": {
+      "onset_offset_ms": 0,
+      "mean_duration_s": 1.2,
+      "max_words": 4,
+      "anchor_y": 0.78
+    },
+    "transitions": {
+      "hard": 1.0,
+      "jump": 0.0,
+      "dissolve": 0.0
+    },
+    "pacing_profile": [
+      0.2,
+      0.0,
+      0.2,
+      0.4,
+      0.2,
+      0.2
+    ]
+  }
+}
